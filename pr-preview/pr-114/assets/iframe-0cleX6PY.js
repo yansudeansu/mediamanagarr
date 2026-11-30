@@ -1,0 +1,1 @@
+import{t as e}from"./iframe-DZ0picja.js";e();
