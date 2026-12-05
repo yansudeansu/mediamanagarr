@@ -1,0 +1,45 @@
+{
+  "components": {
+    "templates-requeststemplate": {
+      "id": "templates-requeststemplate",
+      "name": "MmRequestsTemplate",
+      "path": "./src/components/templates/MmRequestsTemplate/MmRequestsTemplate.stories.ts",
+      "stories": {
+        "templates-requeststemplate--default": {
+          "id": "templates-requeststemplate--default",
+          "name": "Default",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "templates-requeststemplate--pending": {
+          "id": "templates-requeststemplate--pending",
+          "name": "Pending",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "templates-requeststemplate--approved": {
+          "id": "templates-requeststemplate--approved",
+          "name": "Approved",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "templates-requeststemplate--empty": {
+          "id": "templates-requeststemplate--empty",
+          "name": "Empty",
+          "warning": "No static snippet: `setup` references `filters`, which the snippet cannot declare."
+        },
+        "templates-requeststemplate--loading": {
+          "id": "templates-requeststemplate--loading",
+          "name": "Loading",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmRequestsTemplate from './MmRequestsTemplate.vue';\n</script>\n\n<template>\n  <MmRequestsTemplate>\n    <p\n      role=\"status\"\n      style=\"margin: 0; color: var(--muted); font-size: 12px;\"\n    >\n      Loading requests…\n    </p>\n  </MmRequestsTemplate>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmRequestsTemplate from './MmRequestsTemplate.vue';\n</script>\n\n<template>\n  <MmRequestsTemplate>\n    <p\n      role=\"status\"\n      style=\"margin: 0; color: var(--muted); font-size: 12px;\"\n    >\n      Loading requests…\n    </p>\n  </MmRequestsTemplate>\n</template>"
+          ]
+        },
+        "templates-requeststemplate--error": {
+          "id": "templates-requeststemplate--error",
+          "name": "Error",
+          "warning": "No static snippet: the `setup` function could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,42 @@
+{
+  "components": {
+    "templates-calendar": {
+      "id": "templates-calendar",
+      "name": "MmCalendarTemplate",
+      "path": "./src/components/templates/MmCalendarTemplate/MmCalendarTemplate.stories.ts",
+      "stories": {
+        "templates-calendar--playground": {
+          "id": "templates-calendar--playground",
+          "name": "Playground",
+          "description": "Interactive calendar with TV episodes and movie releases.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "templates-calendar--empty": {
+          "id": "templates-calendar--empty",
+          "name": "Empty",
+          "description": "Calendar without scheduled releases.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "templates-calendar--loading": {
+          "id": "templates-calendar--loading",
+          "name": "Loading",
+          "description": "Calendar displaying its loading state.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "templates-calendar--tv-releases": {
+          "id": "templates-calendar--tv-releases",
+          "name": "Tv Releases",
+          "description": "Calendar containing only TV releases.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "templates-calendar--movie-releases": {
+          "id": "templates-calendar--movie-releases",
+          "name": "Movie Releases",
+          "description": "Calendar containing only movie releases.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "docs": {
+    "foundations-design-tokens--docs": {
+      "id": "foundations-design-tokens--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/foundations-design-tokens--docs.json#/components/foundations-design-tokens--docs/docs/foundations-design-tokens--docs"
+      },
+      "title": "Foundations/Design Tokens",
+      "summary": "# Design Tokens The visual foundation of **MediaManagarr**. A shared design language for t..."
+    },
+    "introduction--docs": {
+      "id": "introduction--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/introduction--docs.json#/components/introduction--docs/docs/introduction--docs"
+      },
+      "title": "Introduction",
+      "summary": "MediaManagarr A browser extension for your self-hosted media ecosystem. Welcome to the **M..."
+    }
+  }
+}

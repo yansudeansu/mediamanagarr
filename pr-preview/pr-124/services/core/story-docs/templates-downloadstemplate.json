@@ -1,0 +1,43 @@
+{
+  "components": {
+    "templates-downloadstemplate": {
+      "id": "templates-downloadstemplate",
+      "name": "MmDownloadsTemplate",
+      "path": "./src/components/templates/MmDownloadsTemplate/MmDownloadsTemplate.stories.ts",
+      "stories": {
+        "templates-downloadstemplate--default": {
+          "id": "templates-downloadstemplate--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` function could not be read statically."
+        },
+        "templates-downloadstemplate--empty": {
+          "id": "templates-downloadstemplate--empty",
+          "name": "Empty",
+          "snippet": "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmDownloadsTemplate from './MmDownloadsTemplate.vue';\nimport MmTorrentList from '../../organisms/MmTorrentList/MmTorrentList.vue';\nimport MmTransferStats from '../../molecules/MmTransferStats/MmTransferStats.vue';\n\nconst page = ref(1)\n</script>\n\n<template>\n  <MmDownloadsTemplate>\n    <template #stats>\n      <MmTransferStats\n        :download-speed=\"0\"\n        :upload-speed=\"0\"\n      />\n    </template>\n\n    <MmTorrentList\n      v-model:page=\"page\"\n      :torrents=\"[]\"\n    />\n  </MmDownloadsTemplate>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmDownloadsTemplate from './MmDownloadsTemplate.vue';\nimport MmTorrentList from '../../organisms/MmTorrentList/MmTorrentList.vue';\nimport MmTransferStats from '../../molecules/MmTransferStats/MmTransferStats.vue';\n\nconst page = ref(1)\n</script>\n\n<template>\n  <MmDownloadsTemplate>\n    <template #stats>\n      <MmTransferStats\n        :download-speed=\"0\"\n        :upload-speed=\"0\"\n      />\n    </template>\n\n    <MmTorrentList\n      v-model:page=\"page\"\n      :torrents=\"[]\"\n    />\n  </MmDownloadsTemplate>\n</template>"
+          ]
+        },
+        "templates-downloadstemplate--loading": {
+          "id": "templates-downloadstemplate--loading",
+          "name": "Loading",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmDownloadsTemplate from './MmDownloadsTemplate.vue';\n</script>\n\n<template>\n  <MmDownloadsTemplate>\n    <p\n      role=\"status\"\n      style=\"margin: 0; color: var(--muted); font-size: 12px;\"\n    >\n      Loading downloads…\n    </p>\n  </MmDownloadsTemplate>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmDownloadsTemplate from './MmDownloadsTemplate.vue';\n</script>\n\n<template>\n  <MmDownloadsTemplate>\n    <p\n      role=\"status\"\n      style=\"margin: 0; color: var(--muted); font-size: 12px;\"\n    >\n      Loading downloads…\n    </p>\n  </MmDownloadsTemplate>\n</template>"
+          ]
+        },
+        "templates-downloadstemplate--error": {
+          "id": "templates-downloadstemplate--error",
+          "name": "Error",
+          "warning": "No static snippet: the `setup` function could not be read statically."
+        },
+        "templates-downloadstemplate--removal-confirmation": {
+          "id": "templates-downloadstemplate--removal-confirmation",
+          "name": "Removal Confirmation",
+          "warning": "No static snippet: the `setup` function could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

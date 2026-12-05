@@ -1,0 +1,45 @@
+{
+  "components": {
+    "templates-upnexttemplate": {
+      "id": "templates-upnexttemplate",
+      "name": "MmUpNextTemplate",
+      "path": "./src/components/templates/MmUpNextTemplate/MmUpNextTemplate.stories.ts",
+      "stories": {
+        "templates-upnexttemplate--default": {
+          "id": "templates-upnexttemplate--default",
+          "name": "Default",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "templates-upnexttemplate--new": {
+          "id": "templates-upnexttemplate--new",
+          "name": "New",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "templates-upnexttemplate--empty": {
+          "id": "templates-upnexttemplate--empty",
+          "name": "Empty",
+          "warning": "No static snippet: `setup` references `filters`, which the snippet cannot declare."
+        },
+        "templates-upnexttemplate--loading": {
+          "id": "templates-upnexttemplate--loading",
+          "name": "Loading",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmUpNextTemplate from './MmUpNextTemplate.vue';\n</script>\n\n<template>\n  <MmUpNextTemplate>\n    <p\n      role=\"status\"\n      style=\"margin: 0; color: var(--muted); font-size: 12px;\"\n    >\n      Loading arrivals…\n    </p>\n  </MmUpNextTemplate>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmUpNextTemplate from './MmUpNextTemplate.vue';\n</script>\n\n<template>\n  <MmUpNextTemplate>\n    <p\n      role=\"status\"\n      style=\"margin: 0; color: var(--muted); font-size: 12px;\"\n    >\n      Loading arrivals…\n    </p>\n  </MmUpNextTemplate>\n</template>"
+          ]
+        },
+        "templates-upnexttemplate--error": {
+          "id": "templates-upnexttemplate--error",
+          "name": "Error",
+          "warning": "No static snippet: the `setup` function could not be read statically."
+        },
+        "templates-upnexttemplate--long-title": {
+          "id": "templates-upnexttemplate--long-title",
+          "name": "Long Title",
+          "warning": "No static snippet: `setup` references `mockArrivals`, which the snippet cannot declare."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

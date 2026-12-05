@@ -1,0 +1,502 @@
+{
+  "components": {
+    "atoms-icon": {
+      "id": "atoms-icon",
+      "name": "MmIcon",
+      "path": "./src/components/atoms/MmIcon/MmIcon.stories.ts",
+      "stories": {
+        "atoms-icon--playground": {
+          "id": "atoms-icon--playground",
+          "name": "Playground",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"settings\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"settings\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--settings": {
+          "id": "atoms-icon--settings",
+          "name": "Settings",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"settings\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"settings\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--menu": {
+          "id": "atoms-icon--menu",
+          "name": "Menu",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"menu\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"menu\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--external-link": {
+          "id": "atoms-icon--external-link",
+          "name": "External Link",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"external-link\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"external-link\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--arrow-left": {
+          "id": "atoms-icon--arrow-left",
+          "name": "Arrow Left",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"arrow-left\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"arrow-left\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--arrow-right": {
+          "id": "atoms-icon--arrow-right",
+          "name": "Arrow Right",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"arrow-right\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"arrow-right\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--arrow-up": {
+          "id": "atoms-icon--arrow-up",
+          "name": "Arrow Up",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"arrow-up\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"arrow-up\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--arrow-down": {
+          "id": "atoms-icon--arrow-down",
+          "name": "Arrow Down",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"arrow-down\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"arrow-down\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--chevron-left": {
+          "id": "atoms-icon--chevron-left",
+          "name": "Chevron Left",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"chevron-left\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"chevron-left\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--chevron-right": {
+          "id": "atoms-icon--chevron-right",
+          "name": "Chevron Right",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"chevron-right\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"chevron-right\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--refresh": {
+          "id": "atoms-icon--refresh",
+          "name": "Refresh",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"refresh\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"refresh\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--detach": {
+          "id": "atoms-icon--detach",
+          "name": "Detach",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"detach\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"detach\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--attach": {
+          "id": "atoms-icon--attach",
+          "name": "Attach",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"attach\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"attach\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--sidebar": {
+          "id": "atoms-icon--sidebar",
+          "name": "Sidebar",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"sidebar\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"sidebar\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--sidebar-close": {
+          "id": "atoms-icon--sidebar-close",
+          "name": "Sidebar Close",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon name=\"sidebar-close\" :size=\"18\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmIcon from './MmIcon.vue';\n</script>\n\n<template>\n  <MmIcon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"sidebar-close\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " :size=\"18\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-icon--gallery": {
+          "id": "atoms-icon--gallery",
+          "name": "Gallery",
+          "warning": "No static snippet: `setup` references `icons`, which the snippet cannot declare."
+        },
+        "atoms-icon--sizes": {
+          "id": "atoms-icon--sizes",
+          "name": "Sizes",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

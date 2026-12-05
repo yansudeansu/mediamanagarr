@@ -1,0 +1,152 @@
+{
+  "components": {
+    "atoms-card": {
+      "id": "atoms-card",
+      "name": "MmCard",
+      "path": "./src/components/atoms/MmCard/MmCard.stories.ts",
+      "stories": {
+        "atoms-card--default": {
+          "id": "atoms-card--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCard from './MmCard.vue';\n</script>\n\n<template>\n  <MmCard padding=\"md\" variant=\"default\">\n    <h3 style=\"margin: 0 0 8px; font-size: 14px;\">Example Movie</h3>\n    <p style=\"margin: 0; color: var(--muted); font-size: 12px;\">\n      Requested by Alice\n    </p>\n  </MmCard>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCard from './MmCard.vue';\n</script>\n\n<template>\n  <MmCard",
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "variant",
+                "padding",
+                "header",
+                "default",
+                "footer"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n    <h3 style=\"margin: 0 0 8px; font-size: 14px;\">Example Movie</h3>\n    <p style=\"margin: 0; color: var(--muted); font-size: 12px;\">\n      Requested by Alice\n    </p>\n  </MmCard>\n</template>"
+          ]
+        },
+        "atoms-card--outlined": {
+          "id": "atoms-card--outlined",
+          "name": "Outlined",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCard from './MmCard.vue';\n</script>\n\n<template>\n  <MmCard padding=\"md\" variant=\"outlined\">\n    <p style=\"margin: 0;\">Outlined card content</p>\n  </MmCard>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCard from './MmCard.vue';\n</script>\n\n<template>\n  <MmCard",
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"outlined\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "variant",
+                "padding",
+                "header",
+                "default",
+                "footer"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n    <p style=\"margin: 0;\">Outlined card content</p>\n  </MmCard>\n</template>"
+          ]
+        },
+        "atoms-card--with-header-and-footer": {
+          "id": "atoms-card--with-header-and-footer",
+          "name": "With Header And Footer",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCard from './MmCard.vue';\n</script>\n\n<template>\n  <MmCard padding=\"md\" variant=\"default\">\n    <template #header>\n      <h3 style=\"margin: 0; font-size: 14px;\">Download activity</h3>\n    </template>\n\n    <p style=\"margin: 0; font-size: 12px;\">\n      3 downloads in progress\n    </p>\n\n    <template #footer>\n      <span style=\"font-size: 12px; color: var(--muted);\">\n        Updated just now\n      </span>\n    </template>\n  </MmCard>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCard from './MmCard.vue';\n</script>\n\n<template>\n  <MmCard",
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "variant",
+                "padding",
+                "header",
+                "default",
+                "footer"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n    <template #header>\n      <h3 style=\"margin: 0; font-size: 14px;\">Download activity</h3>\n    </template>\n\n    <p style=\"margin: 0; font-size: 12px;\">\n      3 downloads in progress\n    </p>\n\n    <template #footer>\n      <span style=\"font-size: 12px; color: var(--muted);\">\n        Updated just now\n      </span>\n    </template>\n  </MmCard>\n</template>"
+          ]
+        },
+        "atoms-card--no-padding": {
+          "id": "atoms-card--no-padding",
+          "name": "No Padding",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCard from './MmCard.vue';\n</script>\n\n<template>\n  <MmCard padding=\"none\" variant=\"default\">\n    <div style=\"padding: 14px;\">\n      Custom layout with manually controlled spacing.\n    </div>\n  </MmCard>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCard from './MmCard.vue';\n</script>\n\n<template>\n  <MmCard",
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding=\"none\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "variant",
+                "padding",
+                "header",
+                "default",
+                "footer"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n    <div style=\"padding: 14px;\">\n      Custom layout with manually controlled spacing.\n    </div>\n  </MmCard>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

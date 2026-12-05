@@ -1,0 +1,97 @@
+{
+  "components": {
+    "app-mediamanagarr": {
+      "id": "app-mediamanagarr",
+      "name": "App",
+      "path": "./src/App.stories.ts",
+      "stories": {
+        "app-mediamanagarr--default": {
+          "id": "app-mediamanagarr--default",
+          "name": "Default",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--up-next": {
+          "id": "app-mediamanagarr--up-next",
+          "name": "Up Next",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--calendar": {
+          "id": "app-mediamanagarr--calendar",
+          "name": "Calendar",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--downloads": {
+          "id": "app-mediamanagarr--downloads",
+          "name": "Downloads",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--settings": {
+          "id": "app-mediamanagarr--settings",
+          "name": "Settings",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--workspace-settings": {
+          "id": "app-mediamanagarr--workspace-settings",
+          "name": "Settings — Workspace",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--settings-connected": {
+          "id": "app-mediamanagarr--settings-connected",
+          "name": "Settings — Connected",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--settings-connection-failed": {
+          "id": "app-mediamanagarr--settings-connection-failed",
+          "name": "Settings — Connection Failed",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--no-services": {
+          "id": "app-mediamanagarr--no-services",
+          "name": "Navigation — No Services",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--jellyfin-only": {
+          "id": "app-mediamanagarr--jellyfin-only",
+          "name": "Navigation — Jellyfin Only",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--seerr-only": {
+          "id": "app-mediamanagarr--seerr-only",
+          "name": "Navigation — Seerr Only",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--sonarr-only": {
+          "id": "app-mediamanagarr--sonarr-only",
+          "name": "Navigation — Sonarr Only",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--radarr-only": {
+          "id": "app-mediamanagarr--radarr-only",
+          "name": "Navigation — Radarr Only",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--q-bittorrent-only": {
+          "id": "app-mediamanagarr--q-bittorrent-only",
+          "name": "Navigation — qBittorrent Only",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--shared-calendar": {
+          "id": "app-mediamanagarr--shared-calendar",
+          "name": "Navigation — Sonarr + Radarr",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--partial-configuration": {
+          "id": "app-mediamanagarr--partial-configuration",
+          "name": "Navigation — Partial Configuration",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "app-mediamanagarr--configured-but-disconnected": {
+          "id": "app-mediamanagarr--configured-but-disconnected",
+          "name": "Navigation — Configured but Disconnected",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

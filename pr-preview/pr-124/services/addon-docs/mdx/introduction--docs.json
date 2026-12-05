@@ -1,0 +1,18 @@
+{
+  "components": {
+    "introduction--docs": {
+      "id": "introduction--docs",
+      "name": "introduction--docs",
+      "docs": {
+        "introduction--docs": {
+          "id": "introduction--docs",
+          "name": "Docs",
+          "path": "./src/stories/Introduction.mdx",
+          "title": "Introduction",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\nimport mmLogo from '../assets/mm-logo.svg'\n\n<Meta title=\"Introduction\" />\n\n<div style={{ marginBottom: '32px' }}>\n  <div\n    style={{\n      display: 'flex',\n      alignItems: 'center',\n      gap: '12px',\n    }}\n  >\n    <img src={mmLogo} alt=\"\" width=\"40\" height=\"40\" />\n\n    <h1 style={{ margin: 0 }}>MediaManagarr</h1>\n\n  </div>\n\n  <p\n    style={{\n      margin: '8px 0 0 52px',\n      color: 'var(--muted)',\n    }}\n  >\n    A browser extension for your self-hosted media ecosystem.\n  </p>\n</div>\n\nWelcome to the **MediaManagarr component library**.\n\nThis Storybook documents the reusable interface components, visual foundations, and accessibility conventions used throughout MediaManagarr.\n\n## Design principles\n\n- **Consistency** — Shared components and tokens keep the interface predictable.\n- **Accessibility** — Semantic HTML, keyboard interaction, and visible focus states.\n- **Simplicity** — Build what the application needs without unnecessary abstractions.\n- **Reusability** — Prefer composable components over duplicated implementations.\n\n## Component organization\n\nMediaManagarr follows a lightweight Atomic Design approach.\n\n### Atoms\n\nSmall, reusable interface elements.\n\n- **MmButton** — Button variants, sizes, and interaction states.\n- **MmIcon** — Consistent icon rendering using Lucide.\n\n### Molecules\n\nComponents composed from smaller interface elements.\n\n- **MmHeader** — Application branding and navigation actions.\n- **MmNavigation** — Main application navigation.\n- **MmFooter** — Application branding and version information.\n\n## Foundations\n\nThe design system uses shared CSS variables for colors, typography, borders, and motion.\n\nExplore **Foundations → Design Tokens** for visual examples and token values.\n\n## Development\n\nRun Storybook locally:\n\n```bash\nnpm run storybook\n```\n\nRun the component tests:\n\n```bash\nnpm run test\n```\n\n## Project\n\n[MediaManagarr on GitHub](https://github.com/yansudeansu/mediamanagarr)\n",
+          "summary": "MediaManagarr A browser extension for your self-hosted media ecosystem. Welcome to the **M..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "components": {
+    "molecules-requestcard": {
+      "id": "molecules-requestcard",
+      "name": "MmRequestCard",
+      "path": "./src/components/molecules/MmRequestCard/MmRequestCard.stories.ts",
+      "stories": {
+        "molecules-requestcard--playground": {
+          "id": "molecules-requestcard--playground",
+          "name": "Playground",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = {\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Pending',\n  mediaStatus: 'Pending',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "request",
+              "text": "{\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Pending',\n  mediaStatus: 'Pending',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\"",
+            {
+              "kind": "props",
+              "except": [
+                "request"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-requestcard--pending": {
+          "id": "molecules-requestcard--pending",
+          "name": "Pending",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = {\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Pending',\n  mediaStatus: 'Pending',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "request",
+              "text": "{\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Pending',\n  mediaStatus: 'Pending',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\"",
+            {
+              "kind": "props",
+              "except": [
+                "request"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-requestcard--approved": {
+          "id": "molecules-requestcard--approved",
+          "name": "Approved",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = {\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Approved',\n  mediaStatus: 'Available',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "request",
+              "text": "{\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Approved',\n  mediaStatus: 'Available',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\"",
+            {
+              "kind": "props",
+              "except": [
+                "request"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-requestcard--declined": {
+          "id": "molecules-requestcard--declined",
+          "name": "Declined",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = {\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Declined',\n  mediaStatus: 'Unknown',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "request",
+              "text": "{\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Declined',\n  mediaStatus: 'Unknown',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\"",
+            {
+              "kind": "props",
+              "except": [
+                "request"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-requestcard--processing": {
+          "id": "molecules-requestcard--processing",
+          "name": "Processing",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = {\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Approved',\n  mediaStatus: 'Processing',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "request",
+              "text": "{\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Approved',\n  mediaStatus: 'Processing',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\"",
+            {
+              "kind": "props",
+              "except": [
+                "request"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-requestcard--partially-available": {
+          "id": "molecules-requestcard--partially-available",
+          "name": "Partially Available",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = {\n  type: 'tv',\n  title: 'Example Series',\n  status: 'Approved',\n  mediaStatus: 'Partially Available',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "request",
+              "text": "{\n  type: 'tv',\n  title: 'Example Series',\n  status: 'Approved',\n  mediaStatus: 'Partially Available',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\"",
+            {
+              "kind": "props",
+              "except": [
+                "request"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-requestcard--tv-show": {
+          "id": "molecules-requestcard--tv-show",
+          "name": "TV Show",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = {\n  type: 'tv',\n  title: 'Example Series',\n  status: 'Approved',\n  mediaStatus: 'Available',\n  requestedBy: 'Jordan',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "request",
+              "text": "{\n  type: 'tv',\n  title: 'Example Series',\n  status: 'Approved',\n  mediaStatus: 'Available',\n  requestedBy: 'Jordan',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\"",
+            {
+              "kind": "props",
+              "except": [
+                "request"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-requestcard--long-title": {
+          "id": "molecules-requestcard--long-title",
+          "name": "Long Title",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = {\n  type: 'movie',\n  title: 'Example Movie — Extended Edition With Additional Bonus Content and an Extremely Long Title for Layout Testing',\n  status: 'Pending',\n  mediaStatus: 'Pending',\n  requestedBy: 'A User With an Extremely Long Display Name',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "request",
+              "text": "{\n  type: 'movie',\n  title: 'Example Movie — Extended Edition With Additional Bonus Content and an Extremely Long Title for Layout Testing',\n  status: 'Pending',\n  mediaStatus: 'Pending',\n  requestedBy: 'A User With an Extremely Long Display Name',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\"",
+            {
+              "kind": "props",
+              "except": [
+                "request"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-requestcard--missing-poster": {
+          "id": "molecules-requestcard--missing-poster",
+          "name": "Missing Poster",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = {\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Pending',\n  mediaStatus: 'Pending',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "request",
+              "text": "{\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Pending',\n  mediaStatus: 'Pending',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\"",
+            {
+              "kind": "props",
+              "except": [
+                "request"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-requestcard--with-poster": {
+          "id": "molecules-requestcard--with-poster",
+          "name": "With Poster",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = {\n  type: 'movie',\n  title: 'Example Movie With Poster',\n  status: 'Pending',\n  mediaStatus: 'Pending',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: 'https://image.tmdb.org/t/p/w185/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg',\n};\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "request",
+              "text": "{\n  type: 'movie',\n  title: 'Example Movie With Poster',\n  status: 'Pending',\n  mediaStatus: 'Pending',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: 'https://image.tmdb.org/t/p/w185/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg',\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\"",
+            {
+              "kind": "props",
+              "except": [
+                "request"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-requestcard--unknown-status": {
+          "id": "molecules-requestcard--unknown-status",
+          "name": "Unknown Status",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = {\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Unknown',\n  mediaStatus: 'Unknown',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "request",
+              "text": "{\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Unknown',\n  mediaStatus: 'Unknown',\n  requestedBy: 'Alex',\n  createdAt: '2026-10-20T12:00:00.000Z',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\"",
+            {
+              "kind": "props",
+              "except": [
+                "request"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-requestcard--invalid-date": {
+          "id": "molecules-requestcard--invalid-date",
+          "name": "Invalid Date",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = {\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Pending',\n  mediaStatus: 'Pending',\n  requestedBy: 'Alex',\n  createdAt: 'invalid-date',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmRequestCard from './MmRequestCard.vue';\n\nconst request = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "request",
+              "text": "{\n  type: 'movie',\n  title: 'Example Movie',\n  status: 'Pending',\n  mediaStatus: 'Pending',\n  requestedBy: 'Alex',\n  createdAt: 'invalid-date',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmRequestCard :request=\"request\"",
+            {
+              "kind": "props",
+              "except": [
+                "request"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

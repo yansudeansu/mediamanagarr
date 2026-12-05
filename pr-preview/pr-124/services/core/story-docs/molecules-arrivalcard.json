@@ -1,0 +1,542 @@
+{
+  "components": {
+    "molecules-arrivalcard": {
+      "id": "molecules-arrivalcard",
+      "name": "MmArrivalCard",
+      "path": "./src/components/molecules/MmArrivalCard/MmArrivalCard.stories.ts",
+      "stories": {
+        "molecules-arrivalcard--movie": {
+          "id": "molecules-arrivalcard--movie",
+          "name": "Movie",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = {\n  id: 'movie-1',\n  type: 'Movie',\n  title: 'Movie 1',\n  subtitle: '2026',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: false,\n};\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"\n    :busy=\"false\"\n    :image=\"null\"\n    :mediaUrl=\"null\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "arrival",
+              "text": "{\n  id: 'movie-1',\n  type: 'Movie',\n  title: 'Movie 1',\n  subtitle: '2026',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: false,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"",
+            {
+              "kind": "attr",
+              "arg": "busy",
+              "text": "\n    :busy=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    :image=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mediaUrl",
+              "text": "\n    :mediaUrl=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "arrival",
+                "image",
+                "busy",
+                "mediaUrl"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onToggleUnread: fn()` could not be resolved statically."
+        },
+        "molecules-arrivalcard--new-movie": {
+          "id": "molecules-arrivalcard--new-movie",
+          "name": "New Movie",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = {\n  id: 'movie-1',\n  type: 'Movie',\n  title: 'Movie 1',\n  subtitle: '2026',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: true,\n};\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"\n    :busy=\"false\"\n    :image=\"null\"\n    :mediaUrl=\"null\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "arrival",
+              "text": "{\n  id: 'movie-1',\n  type: 'Movie',\n  title: 'Movie 1',\n  subtitle: '2026',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: true,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"",
+            {
+              "kind": "attr",
+              "arg": "busy",
+              "text": "\n    :busy=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    :image=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mediaUrl",
+              "text": "\n    :mediaUrl=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "arrival",
+                "image",
+                "busy",
+                "mediaUrl"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onToggleUnread: fn()` could not be resolved statically."
+        },
+        "molecules-arrivalcard--episode": {
+          "id": "molecules-arrivalcard--episode",
+          "name": "Episode",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = {\n  id: 'episode-1',\n  type: 'Episode',\n  title: 'Episode 1',\n  subtitle: 'TV Show 1 · S01E01',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'tv-show-1',\n  imageTag: null,\n  unread: false,\n};\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"\n    :busy=\"false\"\n    :image=\"null\"\n    :mediaUrl=\"null\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "arrival",
+              "text": "{\n  id: 'episode-1',\n  type: 'Episode',\n  title: 'Episode 1',\n  subtitle: 'TV Show 1 · S01E01',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'tv-show-1',\n  imageTag: null,\n  unread: false,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"",
+            {
+              "kind": "attr",
+              "arg": "busy",
+              "text": "\n    :busy=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    :image=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mediaUrl",
+              "text": "\n    :mediaUrl=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "arrival",
+                "image",
+                "busy",
+                "mediaUrl"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onToggleUnread: fn()` could not be resolved statically."
+        },
+        "molecules-arrivalcard--new-episode": {
+          "id": "molecules-arrivalcard--new-episode",
+          "name": "New Episode",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = {\n  id: 'episode-2',\n  type: 'Episode',\n  title: 'Episode 2',\n  subtitle: 'TV Show 1 · S01E02',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'tv-show-1',\n  imageTag: null,\n  unread: true,\n};\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"\n    :busy=\"false\"\n    :image=\"null\"\n    :mediaUrl=\"null\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "arrival",
+              "text": "{\n  id: 'episode-2',\n  type: 'Episode',\n  title: 'Episode 2',\n  subtitle: 'TV Show 1 · S01E02',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'tv-show-1',\n  imageTag: null,\n  unread: true,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"",
+            {
+              "kind": "attr",
+              "arg": "busy",
+              "text": "\n    :busy=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    :image=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mediaUrl",
+              "text": "\n    :mediaUrl=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "arrival",
+                "image",
+                "busy",
+                "mediaUrl"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onToggleUnread: fn()` could not be resolved statically."
+        },
+        "molecules-arrivalcard--long-title": {
+          "id": "molecules-arrivalcard--long-title",
+          "name": "Long Title",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = {\n  id: 'movie-1',\n  type: 'Movie',\n  title: 'Movie 1 — Extended Edition With Additional Bonus Content and an Extremely Long Title for Layout Testing',\n  subtitle: '2026 · Extended Edition With an Extremely Long Subtitle for Layout Testing',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: false,\n};\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"\n    :busy=\"false\"\n    :image=\"null\"\n    :mediaUrl=\"null\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "arrival",
+              "text": "{\n  id: 'movie-1',\n  type: 'Movie',\n  title: 'Movie 1 — Extended Edition With Additional Bonus Content and an Extremely Long Title for Layout Testing',\n  subtitle: '2026 · Extended Edition With an Extremely Long Subtitle for Layout Testing',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: false,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"",
+            {
+              "kind": "attr",
+              "arg": "busy",
+              "text": "\n    :busy=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    :image=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mediaUrl",
+              "text": "\n    :mediaUrl=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "arrival",
+                "image",
+                "busy",
+                "mediaUrl"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onToggleUnread: fn()` could not be resolved statically."
+        },
+        "molecules-arrivalcard--missing-artwork": {
+          "id": "molecules-arrivalcard--missing-artwork",
+          "name": "Missing Artwork",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = {\n  id: 'movie-1',\n  type: 'Movie',\n  title: 'Movie 1',\n  subtitle: '2026',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: false,\n};\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"\n    :busy=\"false\"\n    :image=\"null\"\n    :mediaUrl=\"null\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "arrival",
+              "text": "{\n  id: 'movie-1',\n  type: 'Movie',\n  title: 'Movie 1',\n  subtitle: '2026',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: false,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"",
+            {
+              "kind": "attr",
+              "arg": "busy",
+              "text": "\n    :busy=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    :image=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mediaUrl",
+              "text": "\n    :mediaUrl=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "arrival",
+                "image",
+                "busy",
+                "mediaUrl"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onToggleUnread: fn()` could not be resolved statically."
+        },
+        "molecules-arrivalcard--with-artwork": {
+          "id": "molecules-arrivalcard--with-artwork",
+          "name": "With Artwork",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = {\n  id: 'movie-1',\n  type: 'Movie',\n  title: 'Movie 2',\n  subtitle: '2026',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: false,\n};\n\nconst image = 'data:image/svg+xml;charset=utf-8,' +\nencodeURIComponent(\n  '<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"180\" viewBox=\"0 0 120 180\"><rect width=\"120\" height=\"180\" fill=\"#153326\"/><circle cx=\"60\" cy=\"64\" r=\"28\" fill=\"#22c55e\"/><text x=\"60\" y=\"123\" text-anchor=\"middle\" font-size=\"13\" fill=\"white\">MOVIE</text></svg>',\n);\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"\n    :busy=\"false\"\n    :image=\"image\"\n    :mediaUrl=\"null\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "arrival",
+              "text": "{\n  id: 'movie-1',\n  type: 'Movie',\n  title: 'Movie 2',\n  subtitle: '2026',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: false,\n}"
+            },
+            ";\n\nconst image = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "image",
+              "text": "'data:image/svg+xml;charset=utf-8,' +\nencodeURIComponent(\n  '<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"180\" viewBox=\"0 0 120 180\"><rect width=\"120\" height=\"180\" fill=\"#153326\"/><circle cx=\"60\" cy=\"64\" r=\"28\" fill=\"#22c55e\"/><text x=\"60\" y=\"123\" text-anchor=\"middle\" font-size=\"13\" fill=\"white\">MOVIE</text></svg>',\n)"
+            },
+            ";\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"",
+            {
+              "kind": "attr",
+              "arg": "busy",
+              "text": "\n    :busy=\"false\"",
+              "space": "\n    "
+            },
+            "\n    :image=\"image\"",
+            {
+              "kind": "attr",
+              "arg": "mediaUrl",
+              "text": "\n    :mediaUrl=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "arrival",
+                "image",
+                "busy",
+                "mediaUrl"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onToggleUnread: fn()` could not be resolved statically."
+        },
+        "molecules-arrivalcard--busy": {
+          "id": "molecules-arrivalcard--busy",
+          "name": "Busy",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = {\n  id: 'movie-1',\n  type: 'Movie',\n  title: 'Movie 1',\n  subtitle: '2026',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: true,\n};\n</script>\n\n<template>\n  <MmArrivalCard :arrival=\"arrival\" busy :image=\"null\" :mediaUrl=\"null\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "arrival",
+              "text": "{\n  id: 'movie-1',\n  type: 'Movie',\n  title: 'Movie 1',\n  subtitle: '2026',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: true,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmArrivalCard :arrival=\"arrival\"",
+            {
+              "kind": "attr",
+              "arg": "busy",
+              "text": " busy",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": " :image=\"null\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "mediaUrl",
+              "text": " :mediaUrl=\"null\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "arrival",
+                "image",
+                "busy",
+                "mediaUrl"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onToggleUnread: fn()` could not be resolved statically."
+        },
+        "molecules-arrivalcard--invalid-date": {
+          "id": "molecules-arrivalcard--invalid-date",
+          "name": "Invalid Date",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = {\n  id: 'movie-1',\n  type: 'Movie',\n  title: 'Movie 1',\n  subtitle: '2026',\n  dateAdded: 'invalid-date',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: false,\n};\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"\n    :busy=\"false\"\n    :image=\"null\"\n    :mediaUrl=\"null\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "arrival",
+              "text": "{\n  id: 'movie-1',\n  type: 'Movie',\n  title: 'Movie 1',\n  subtitle: '2026',\n  dateAdded: 'invalid-date',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: false,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"",
+            {
+              "kind": "attr",
+              "arg": "busy",
+              "text": "\n    :busy=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    :image=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mediaUrl",
+              "text": "\n    :mediaUrl=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "arrival",
+                "image",
+                "busy",
+                "mediaUrl"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onToggleUnread: fn()` could not be resolved statically."
+        },
+        "molecules-arrivalcard--linked-movie": {
+          "id": "molecules-arrivalcard--linked-movie",
+          "name": "Linked Movie",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = {\n  id: '0123456789abcdef0123456789abcdef',\n  type: 'Movie',\n  title: 'Movie 1',\n  subtitle: '2026',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: false,\n};\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"\n    :busy=\"false\"\n    :image=\"null\"\n    mediaUrl=\"https://media.example.com/jellyfin/web/#/details?id=0123456789abcdef0123456789abcdef\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "arrival",
+              "text": "{\n  id: '0123456789abcdef0123456789abcdef',\n  type: 'Movie',\n  title: 'Movie 1',\n  subtitle: '2026',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'movie-1',\n  imageTag: null,\n  unread: false,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"",
+            {
+              "kind": "attr",
+              "arg": "busy",
+              "text": "\n    :busy=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    :image=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mediaUrl",
+              "text": "\n    mediaUrl=\"https://media.example.com/jellyfin/web/#/details?id=0123456789abcdef0123456789abcdef\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "arrival",
+                "image",
+                "busy",
+                "mediaUrl"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onToggleUnread: fn()` could not be resolved statically."
+        },
+        "molecules-arrivalcard--linked-episode": {
+          "id": "molecules-arrivalcard--linked-episode",
+          "name": "Linked Episode",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = {\n  id: 'abcdef0123456789abcdef0123456789',\n  type: 'Episode',\n  title: 'Episode 1',\n  subtitle: 'TV Show 1 · S01E01',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'tv-show-1',\n  imageTag: null,\n  unread: false,\n};\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"\n    :busy=\"false\"\n    :image=\"null\"\n    mediaUrl=\"https://media.example.com/jellyfin/web/#/details?id=abcdef0123456789abcdef0123456789\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmArrivalCard from './MmArrivalCard.vue';\n\nconst arrival = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "arrival",
+              "text": "{\n  id: 'abcdef0123456789abcdef0123456789',\n  type: 'Episode',\n  title: 'Episode 1',\n  subtitle: 'TV Show 1 · S01E01',\n  dateAdded: '2026-10-20T12:00:00.000Z',\n  imageId: 'tv-show-1',\n  imageTag: null,\n  unread: false,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmArrivalCard\n    :arrival=\"arrival\"",
+            {
+              "kind": "attr",
+              "arg": "busy",
+              "text": "\n    :busy=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    :image=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mediaUrl",
+              "text": "\n    mediaUrl=\"https://media.example.com/jellyfin/web/#/details?id=abcdef0123456789abcdef0123456789\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "arrival",
+                "image",
+                "busy",
+                "mediaUrl"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onToggleUnread: fn()` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

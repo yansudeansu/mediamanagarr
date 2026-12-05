@@ -1,0 +1,432 @@
+{
+  "components": {
+    "molecules-torrentcard": {
+      "id": "molecules-torrentcard",
+      "name": "MmTorrentCard",
+      "path": "./src/components/molecules/MmTorrentCard/MmTorrentCard.stories.ts",
+      "stories": {
+        "molecules-torrentcard--downloading": {
+          "id": "molecules-torrentcard--downloading",
+          "name": "Downloading",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = {\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Downloading',\n  statusVariant: 'downloading',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '2.4 MiB/s',\n  uploadSpeedLabel: '122 KiB/s',\n  etaLabel: '1h 0m',\n  primaryActionLabel: 'Stop',\n};\n</script>\n\n<template>\n  <MmTorrentCard :disabled=\"false\" :pendingAction=\"null\" :torrent=\"torrent\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "torrent",
+              "text": "{\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Downloading',\n  statusVariant: 'downloading',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '2.4 MiB/s',\n  uploadSpeedLabel: '122 KiB/s',\n  etaLabel: '1h 0m',\n  primaryActionLabel: 'Stop',\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmTorrentCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " :disabled=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": " :pendingAction=\"null\"",
+              "space": " "
+            },
+            " :torrent=\"torrent\"",
+            {
+              "kind": "props",
+              "except": [
+                "torrent",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onPrimaryAction: fn()`, `onRemove: fn()` could not be resolved statically."
+        },
+        "molecules-torrentcard--stalled": {
+          "id": "molecules-torrentcard--stalled",
+          "name": "Stalled",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = {\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Stalled',\n  statusVariant: 'neutral',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '0 B/s',\n  uploadSpeedLabel: '122 KiB/s',\n  etaLabel: 'Unknown',\n  primaryActionLabel: 'Stop',\n};\n</script>\n\n<template>\n  <MmTorrentCard :disabled=\"false\" :pendingAction=\"null\" :torrent=\"torrent\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "torrent",
+              "text": "{\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Stalled',\n  statusVariant: 'neutral',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '0 B/s',\n  uploadSpeedLabel: '122 KiB/s',\n  etaLabel: 'Unknown',\n  primaryActionLabel: 'Stop',\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmTorrentCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " :disabled=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": " :pendingAction=\"null\"",
+              "space": " "
+            },
+            " :torrent=\"torrent\"",
+            {
+              "kind": "props",
+              "except": [
+                "torrent",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onPrimaryAction: fn()`, `onRemove: fn()` could not be resolved statically."
+        },
+        "molecules-torrentcard--seeding": {
+          "id": "molecules-torrentcard--seeding",
+          "name": "Seeding",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = {\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Seeding',\n  statusVariant: 'seeding',\n  progress: 100,\n  progressLabel: '100.0%',\n  sizeLabel: '7.5 GiB / 7.5 GiB',\n  downloadSpeedLabel: '0 B/s',\n  uploadSpeedLabel: '781 KiB/s',\n  etaLabel: 'Complete',\n  primaryActionLabel: 'Stop',\n};\n</script>\n\n<template>\n  <MmTorrentCard :disabled=\"false\" :pendingAction=\"null\" :torrent=\"torrent\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "torrent",
+              "text": "{\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Seeding',\n  statusVariant: 'seeding',\n  progress: 100,\n  progressLabel: '100.0%',\n  sizeLabel: '7.5 GiB / 7.5 GiB',\n  downloadSpeedLabel: '0 B/s',\n  uploadSpeedLabel: '781 KiB/s',\n  etaLabel: 'Complete',\n  primaryActionLabel: 'Stop',\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmTorrentCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " :disabled=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": " :pendingAction=\"null\"",
+              "space": " "
+            },
+            " :torrent=\"torrent\"",
+            {
+              "kind": "props",
+              "except": [
+                "torrent",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onPrimaryAction: fn()`, `onRemove: fn()` could not be resolved statically."
+        },
+        "molecules-torrentcard--stopped": {
+          "id": "molecules-torrentcard--stopped",
+          "name": "Stopped",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = {\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Stopped',\n  statusVariant: 'stopped',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '0 B/s',\n  uploadSpeedLabel: '0 B/s',\n  etaLabel: 'Unknown',\n  primaryActionLabel: 'Start',\n};\n</script>\n\n<template>\n  <MmTorrentCard :disabled=\"false\" :pendingAction=\"null\" :torrent=\"torrent\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "torrent",
+              "text": "{\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Stopped',\n  statusVariant: 'stopped',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '0 B/s',\n  uploadSpeedLabel: '0 B/s',\n  etaLabel: 'Unknown',\n  primaryActionLabel: 'Start',\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmTorrentCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " :disabled=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": " :pendingAction=\"null\"",
+              "space": " "
+            },
+            " :torrent=\"torrent\"",
+            {
+              "kind": "props",
+              "except": [
+                "torrent",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onPrimaryAction: fn()`, `onRemove: fn()` could not be resolved statically."
+        },
+        "molecules-torrentcard--nearly-complete": {
+          "id": "molecules-torrentcard--nearly-complete",
+          "name": "Nearly Complete",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = {\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Downloading',\n  statusVariant: 'downloading',\n  progress: 98.7,\n  progressLabel: '98.7%',\n  sizeLabel: '7.4 GiB / 7.5 GiB',\n  downloadSpeedLabel: '2.4 MiB/s',\n  uploadSpeedLabel: '122 KiB/s',\n  etaLabel: '2m 0s',\n  primaryActionLabel: 'Stop',\n};\n</script>\n\n<template>\n  <MmTorrentCard :disabled=\"false\" :pendingAction=\"null\" :torrent=\"torrent\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "torrent",
+              "text": "{\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Downloading',\n  statusVariant: 'downloading',\n  progress: 98.7,\n  progressLabel: '98.7%',\n  sizeLabel: '7.4 GiB / 7.5 GiB',\n  downloadSpeedLabel: '2.4 MiB/s',\n  uploadSpeedLabel: '122 KiB/s',\n  etaLabel: '2m 0s',\n  primaryActionLabel: 'Stop',\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmTorrentCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " :disabled=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": " :pendingAction=\"null\"",
+              "space": " "
+            },
+            " :torrent=\"torrent\"",
+            {
+              "kind": "props",
+              "except": [
+                "torrent",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onPrimaryAction: fn()`, `onRemove: fn()` could not be resolved statically."
+        },
+        "molecules-torrentcard--error": {
+          "id": "molecules-torrentcard--error",
+          "name": "Error",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = {\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Error',\n  statusVariant: 'error',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '0 B/s',\n  uploadSpeedLabel: '0 B/s',\n  etaLabel: 'Unknown',\n  primaryActionLabel: 'Stop',\n};\n</script>\n\n<template>\n  <MmTorrentCard :disabled=\"false\" :pendingAction=\"null\" :torrent=\"torrent\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "torrent",
+              "text": "{\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Error',\n  statusVariant: 'error',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '0 B/s',\n  uploadSpeedLabel: '0 B/s',\n  etaLabel: 'Unknown',\n  primaryActionLabel: 'Stop',\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmTorrentCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " :disabled=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": " :pendingAction=\"null\"",
+              "space": " "
+            },
+            " :torrent=\"torrent\"",
+            {
+              "kind": "props",
+              "except": [
+                "torrent",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onPrimaryAction: fn()`, `onRemove: fn()` could not be resolved statically."
+        },
+        "molecules-torrentcard--long-name": {
+          "id": "molecules-torrentcard--long-name",
+          "name": "Long Name",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = {\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) Extended Edition With Additional Bonus Content and an Extremely Long Filename for Layout Testing - 2160p HDR',\n  statusLabel: 'Downloading',\n  statusVariant: 'downloading',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '2.4 MiB/s',\n  uploadSpeedLabel: '122 KiB/s',\n  etaLabel: '1h 0m',\n  primaryActionLabel: 'Stop',\n};\n</script>\n\n<template>\n  <MmTorrentCard :disabled=\"false\" :pendingAction=\"null\" :torrent=\"torrent\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "torrent",
+              "text": "{\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) Extended Edition With Additional Bonus Content and an Extremely Long Filename for Layout Testing - 2160p HDR',\n  statusLabel: 'Downloading',\n  statusVariant: 'downloading',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '2.4 MiB/s',\n  uploadSpeedLabel: '122 KiB/s',\n  etaLabel: '1h 0m',\n  primaryActionLabel: 'Stop',\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmTorrentCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " :disabled=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": " :pendingAction=\"null\"",
+              "space": " "
+            },
+            " :torrent=\"torrent\"",
+            {
+              "kind": "props",
+              "except": [
+                "torrent",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onPrimaryAction: fn()`, `onRemove: fn()` could not be resolved statically."
+        },
+        "molecules-torrentcard--stop-pending": {
+          "id": "molecules-torrentcard--stop-pending",
+          "name": "Stop Pending",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = {\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Downloading',\n  statusVariant: 'downloading',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '2.4 MiB/s',\n  uploadSpeedLabel: '122 KiB/s',\n  etaLabel: '1h 0m',\n  primaryActionLabel: 'Stop',\n};\n</script>\n\n<template>\n  <MmTorrentCard :disabled=\"false\" pendingAction=\"primary\" :torrent=\"torrent\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "torrent",
+              "text": "{\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Downloading',\n  statusVariant: 'downloading',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '2.4 MiB/s',\n  uploadSpeedLabel: '122 KiB/s',\n  etaLabel: '1h 0m',\n  primaryActionLabel: 'Stop',\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmTorrentCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " :disabled=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": " pendingAction=\"primary\"",
+              "space": " "
+            },
+            " :torrent=\"torrent\"",
+            {
+              "kind": "props",
+              "except": [
+                "torrent",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onPrimaryAction: fn()`, `onRemove: fn()` could not be resolved statically."
+        },
+        "molecules-torrentcard--remove-pending": {
+          "id": "molecules-torrentcard--remove-pending",
+          "name": "Remove Pending",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = {\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Downloading',\n  statusVariant: 'downloading',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '2.4 MiB/s',\n  uploadSpeedLabel: '122 KiB/s',\n  etaLabel: '1h 0m',\n  primaryActionLabel: 'Stop',\n};\n</script>\n\n<template>\n  <MmTorrentCard :disabled=\"false\" pendingAction=\"remove\" :torrent=\"torrent\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "torrent",
+              "text": "{\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Downloading',\n  statusVariant: 'downloading',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '2.4 MiB/s',\n  uploadSpeedLabel: '122 KiB/s',\n  etaLabel: '1h 0m',\n  primaryActionLabel: 'Stop',\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmTorrentCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " :disabled=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": " pendingAction=\"remove\"",
+              "space": " "
+            },
+            " :torrent=\"torrent\"",
+            {
+              "kind": "props",
+              "except": [
+                "torrent",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onPrimaryAction: fn()`, `onRemove: fn()` could not be resolved statically."
+        },
+        "molecules-torrentcard--disabled": {
+          "id": "molecules-torrentcard--disabled",
+          "name": "Disabled",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = {\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Downloading',\n  statusVariant: 'downloading',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '2.4 MiB/s',\n  uploadSpeedLabel: '122 KiB/s',\n  etaLabel: '1h 0m',\n  primaryActionLabel: 'Stop',\n};\n</script>\n\n<template>\n  <MmTorrentCard disabled :pendingAction=\"null\" :torrent=\"torrent\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTorrentCard from './MmTorrentCard.vue';\n\nconst torrent = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "torrent",
+              "text": "{\n  id: 'a'.repeat(40),\n  name: 'Example Download (2026) 1080p WEB-DL',\n  statusLabel: 'Downloading',\n  statusVariant: 'downloading',\n  progress: 42.5,\n  progressLabel: '42.5%',\n  sizeLabel: '3.2 GiB / 7.5 GiB',\n  downloadSpeedLabel: '2.4 MiB/s',\n  uploadSpeedLabel: '122 KiB/s',\n  etaLabel: '1h 0m',\n  primaryActionLabel: 'Stop',\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmTorrentCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": " :pendingAction=\"null\"",
+              "space": " "
+            },
+            " :torrent=\"torrent\"",
+            {
+              "kind": "props",
+              "except": [
+                "torrent",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onPrimaryAction: fn()`, `onRemove: fn()` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

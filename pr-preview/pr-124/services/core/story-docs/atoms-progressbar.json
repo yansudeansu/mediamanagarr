@@ -1,0 +1,332 @@
+{
+  "components": {
+    "atoms-progressbar": {
+      "id": "atoms-progressbar",
+      "name": "MmProgressBar",
+      "path": "./src/components/atoms/MmProgressBar/MmProgressBar.stories.ts",
+      "stories": {
+        "atoms-progressbar--playground": {
+          "id": "atoms-progressbar--playground",
+          "name": "Playground",
+          "description": "Interactive playground for all progress bar properties.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar label=\"Progress\" :showPercentage=\"false\" :value=\"50\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Progress\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPercentage",
+              "text": " :showPercentage=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " :value=\"50\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "label",
+                "showPercentage"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-progressbar--default": {
+          "id": "atoms-progressbar--default",
+          "name": "Default",
+          "description": "Standard progress bar at 50%.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar label=\"Progress\" :showPercentage=\"false\" :value=\"50\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Progress\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPercentage",
+              "text": " :showPercentage=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " :value=\"50\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "label",
+                "showPercentage"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-progressbar--empty": {
+          "id": "atoms-progressbar--empty",
+          "name": "Empty",
+          "description": "Empty progress bar.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar label=\"Progress\" :showPercentage=\"false\" :value=\"0\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Progress\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPercentage",
+              "text": " :showPercentage=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " :value=\"0\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "label",
+                "showPercentage"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-progressbar--downloading": {
+          "id": "atoms-progressbar--downloading",
+          "name": "Downloading",
+          "description": "Partially completed progress with a visible percentage.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar label=\"Downloading\" showPercentage :value=\"42.5\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Downloading\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPercentage",
+              "text": " showPercentage",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " :value=\"42.5\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "label",
+                "showPercentage"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-progressbar--nearly-complete": {
+          "id": "atoms-progressbar--nearly-complete",
+          "name": "Nearly Complete",
+          "description": "Progress approaching completion.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar label=\"Almost finished\" showPercentage :value=\"96.8\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Almost finished\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPercentage",
+              "text": " showPercentage",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " :value=\"96.8\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "label",
+                "showPercentage"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-progressbar--complete": {
+          "id": "atoms-progressbar--complete",
+          "name": "Complete",
+          "description": "Fully completed progress bar.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar label=\"Complete\" showPercentage :value=\"100\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Complete\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPercentage",
+              "text": " showPercentage",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " :value=\"100\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "label",
+                "showPercentage"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-progressbar--invalid-value": {
+          "id": "atoms-progressbar--invalid-value",
+          "name": "Invalid Value",
+          "description": "Negative values are clamped to zero.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar label=\"Negative progress\" showPercentage :value=\"-25\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Negative progress\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPercentage",
+              "text": " showPercentage",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " :value=\"-25\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "label",
+                "showPercentage"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-progressbar--over-maximum": {
+          "id": "atoms-progressbar--over-maximum",
+          "name": "Over Maximum",
+          "description": "Values above 100 are clamped to 100.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar label=\"Over maximum\" showPercentage :value=\"150\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmProgressBar from './MmProgressBar.vue';\n</script>\n\n<template>\n  <MmProgressBar",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Over maximum\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPercentage",
+              "text": " showPercentage",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " :value=\"150\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "label",
+                "showPercentage"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

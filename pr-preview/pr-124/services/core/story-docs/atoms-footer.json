@@ -1,0 +1,170 @@
+{
+  "components": {
+    "atoms-footer": {
+      "id": "atoms-footer",
+      "name": "MmFooter",
+      "path": "./src/components/atoms/MmFooter/MmFooter.stories.ts",
+      "stories": {
+        "atoms-footer--playground": {
+          "id": "atoms-footer--playground",
+          "name": "Playground",
+          "description": "Interactive playground.\nChange the brand and version using Storybook controls.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmFooter from './MmFooter.vue';\n</script>\n\n<template>\n  <MmFooter brand=\"Example App\" version=\"0.1.0\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmFooter from './MmFooter.vue';\n</script>\n\n<template>\n  <MmFooter",
+            {
+              "kind": "attr",
+              "arg": "brand",
+              "text": " brand=\"Example App\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "version",
+              "text": " version=\"0.1.0\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "brand",
+                "version"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-footer--default": {
+          "id": "atoms-footer--default",
+          "name": "Default",
+          "description": "Standard footer with a brand and version.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmFooter from './MmFooter.vue';\n</script>\n\n<template>\n  <MmFooter brand=\"Example App\" version=\"0.1.0\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmFooter from './MmFooter.vue';\n</script>\n\n<template>\n  <MmFooter",
+            {
+              "kind": "attr",
+              "arg": "brand",
+              "text": " brand=\"Example App\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "version",
+              "text": " version=\"0.1.0\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "brand",
+                "version"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-footer--without-version": {
+          "id": "atoms-footer--without-version",
+          "name": "Without Version",
+          "description": "Footer without a version number.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmFooter from './MmFooter.vue';\n</script>\n\n<template>\n  <MmFooter brand=\"Example App\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmFooter from './MmFooter.vue';\n</script>\n\n<template>\n  <MmFooter",
+            {
+              "kind": "attr",
+              "arg": "brand",
+              "text": " brand=\"Example App\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "brand"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-footer--prerelease": {
+          "id": "atoms-footer--prerelease",
+          "name": "Prerelease",
+          "description": "Footer with a prerelease version.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmFooter from './MmFooter.vue';\n</script>\n\n<template>\n  <MmFooter brand=\"Example App\" version=\"1.0.0-beta.2\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmFooter from './MmFooter.vue';\n</script>\n\n<template>\n  <MmFooter",
+            {
+              "kind": "attr",
+              "arg": "brand",
+              "text": " brand=\"Example App\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "version",
+              "text": " version=\"1.0.0-beta.2\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "brand",
+                "version"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-footer--custom-brand": {
+          "id": "atoms-footer--custom-brand",
+          "name": "Custom Brand",
+          "description": "Demonstrates that the footer can display different brands.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmFooter from './MmFooter.vue';\n</script>\n\n<template>\n  <MmFooter brand=\"My Dashboard\" version=\"2.3.0\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmFooter from './MmFooter.vue';\n</script>\n\n<template>\n  <MmFooter",
+            {
+              "kind": "attr",
+              "arg": "brand",
+              "text": " brand=\"My Dashboard\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "version",
+              "text": " version=\"2.3.0\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "brand",
+                "version"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,105 @@
+{
+  "components": {
+    "atoms-panel": {
+      "id": "atoms-panel",
+      "name": "MmPanel",
+      "path": "./src/components/atoms/MmPanel/MmPanel.stories.ts",
+      "stories": {
+        "atoms-panel--playground": {
+          "id": "atoms-panel--playground",
+          "name": "Playground",
+          "description": "Interactive playground demonstrating the default slot and padding control.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmPanel from './MmPanel.vue';\n</script>\n\n<template>\n  <div style=\"width: 340px; max-width: 100%\">\n    <mm-panel padding=\"md\" aria-label=\"Example panel\">\n      <h2 style=\"margin: 0; font-size: var(--font-size-md)\">\n        Panel heading\n      </h2>\n\n      <p style=\"margin: 0; color: var(--muted); font-size: var(--font-size-sm)\">\n        A reusable container for related information and controls.\n      </p>\n    </mm-panel>\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmPanel from './MmPanel.vue';\n</script>\n\n<template>\n  <div style=\"width: 340px; max-width: 100%\">\n    <mm-panel",
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "aria-label",
+                "ariaLabel",
+                "padding",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " aria-label=\"Example panel\">\n      <h2 style=\"margin: 0; font-size: var(--font-size-md)\">\n        Panel heading\n      </h2>\n\n      <p style=\"margin: 0; color: var(--muted); font-size: var(--font-size-sm)\">\n        A reusable container for related information and controls.\n      </p>\n    </mm-panel>\n  </div>\n</template>"
+          ]
+        },
+        "atoms-panel--compact": {
+          "id": "atoms-panel--compact",
+          "name": "Compact",
+          "description": "Smaller padding for compact groups of related content.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmPanel from './MmPanel.vue';\n</script>\n\n<template>\n  <div style=\"width: 340px; max-width: 100%\">\n    <mm-panel padding=\"sm\" aria-label=\"Compact panel\">\n      <p style=\"margin: 0\">\n        Compact panel content\n      </p>\n    </mm-panel>\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmPanel from './MmPanel.vue';\n</script>\n\n<template>\n  <div style=\"width: 340px; max-width: 100%\">\n    <mm-panel",
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "aria-label",
+                "ariaLabel",
+                "padding",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " aria-label=\"Compact panel\">\n      <p style=\"margin: 0\">\n        Compact panel content\n      </p>\n    </mm-panel>\n  </div>\n</template>"
+          ]
+        },
+        "atoms-panel--with-controls": {
+          "id": "atoms-panel--with-controls",
+          "name": "With Controls",
+          "description": "Demonstrates a panel containing an interactive form control.\nState is local to Storybook.",
+          "warning": "No static snippet: `setup` references `preferenceOptions`, which the snippet cannot declare."
+        },
+        "atoms-panel--with-information": {
+          "id": "atoms-panel--with-information",
+          "name": "With Information",
+          "description": "Demonstrates a panel containing grouped information.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmPanel from './MmPanel.vue';\n</script>\n\n<template>\n  <div style=\"width: 340px; max-width: 100%\">\n    <mm-panel padding=\"md\" aria-label=\"Account information\">\n      <h2 style=\"margin: 0; font-size: var(--font-size-md)\">\n        Account information\n      </h2>\n\n      <div style=\"display: flex; flex-direction: column; gap: var(--space-2)\">\n        <p style=\"margin: 0\">\n          <strong>Name:</strong> Example User\n        </p>\n\n        <p style=\"margin: 0\">\n          <strong>Role:</strong> Editor\n        </p>\n\n        <p style=\"margin: 0\">\n          <strong>Status:</strong> Active\n        </p>\n      </div>\n    </mm-panel>\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmPanel from './MmPanel.vue';\n</script>\n\n<template>\n  <div style=\"width: 340px; max-width: 100%\">\n    <mm-panel",
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "aria-label",
+                "ariaLabel",
+                "padding",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " aria-label=\"Account information\">\n      <h2 style=\"margin: 0; font-size: var(--font-size-md)\">\n        Account information\n      </h2>\n\n      <div style=\"display: flex; flex-direction: column; gap: var(--space-2)\">\n        <p style=\"margin: 0\">\n          <strong>Name:</strong> Example User\n        </p>\n\n        <p style=\"margin: 0\">\n          <strong>Role:</strong> Editor\n        </p>\n\n        <p style=\"margin: 0\">\n          <strong>Status:</strong> Active\n        </p>\n      </div>\n    </mm-panel>\n  </div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,361 @@
+{
+  "components": {
+    "organisms-calendardetails": {
+      "id": "organisms-calendardetails",
+      "name": "MmCalendarDetails",
+      "path": "./src/components/organisms/MmCalendarDetails/MmCalendarDetails.stories.ts",
+      "stories": {
+        "organisms-calendardetails--default": {
+          "id": "organisms-calendardetails--default",
+          "name": "Default",
+          "description": "A selected day containing TV and movie releases.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n\nconst images = {};\n</script>\n\n<template>\n  <MmCalendarDetails date=\"2026-11-05\" :images=\"images\" :loading=\"false\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n\nconst images = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "images",
+              "text": "{}"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarDetails",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": " date=\"2026-11-05\"",
+              "space": " "
+            },
+            " :images=\"images\"",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " :loading=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "images",
+                "loading"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem, movieItem]`, `tvItem`, `movieItem` could not be resolved statically."
+        },
+        "organisms-calendardetails--empty": {
+          "id": "organisms-calendardetails--empty",
+          "name": "Empty",
+          "description": "A day with no scheduled releases.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n\nconst images = {};\n\nconst items = [];\n</script>\n\n<template>\n  <MmCalendarDetails\n    date=\"2026-11-05\"\n    :images=\"images\"\n    :items=\"items\"\n    :loading=\"false\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n\nconst images = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "images",
+              "text": "{}"
+            },
+            ";\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarDetails",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": "\n    date=\"2026-11-05\"",
+              "space": "\n    "
+            },
+            "\n    :images=\"images\"\n    :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    :loading=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "items",
+                "images",
+                "loading"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        },
+        "organisms-calendardetails--single-episode": {
+          "id": "organisms-calendardetails--single-episode",
+          "name": "Single Episode",
+          "description": "A day containing one TV episode.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n\nconst images = {};\n</script>\n\n<template>\n  <MmCalendarDetails date=\"2026-11-05\" :images=\"images\" :loading=\"false\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n\nconst images = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "images",
+              "text": "{}"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarDetails",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": " date=\"2026-11-05\"",
+              "space": " "
+            },
+            " :images=\"images\"",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " :loading=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "images",
+                "loading"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem]`, `tvItem` could not be resolved statically."
+        },
+        "organisms-calendardetails--single-movie": {
+          "id": "organisms-calendardetails--single-movie",
+          "name": "Single Movie",
+          "description": "A day containing one movie.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n\nconst images = {};\n</script>\n\n<template>\n  <MmCalendarDetails date=\"2026-11-05\" :images=\"images\" :loading=\"false\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n\nconst images = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "images",
+              "text": "{}"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarDetails",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": " date=\"2026-11-05\"",
+              "space": " "
+            },
+            " :images=\"images\"",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " :loading=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "images",
+                "loading"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [movieItem]`, `movieItem` could not be resolved statically."
+        },
+        "organisms-calendardetails--multiple-releases": {
+          "id": "organisms-calendardetails--multiple-releases",
+          "name": "Multiple Releases",
+          "description": "A day containing several releases.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n\nconst images = {};\n</script>\n\n<template>\n  <MmCalendarDetails date=\"2026-11-05\" :images=\"images\" :loading=\"false\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n\nconst images = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "images",
+              "text": "{}"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarDetails",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": " date=\"2026-11-05\"",
+              "space": " "
+            },
+            " :images=\"images\"",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " :loading=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "images",
+                "loading"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem, movieItem, {\n  id: 'episode-102',\n  source: 'sonarr',\n  type: 'tv',\n  title: 'TV Show 2',\n  subtitle: 'S01E01 · Episode 1',\n  date: '2026-11-05',\n  releaseType: 'air',\n  posterUrl: null,\n}, {\n  id: 'movie-202',\n  source: 'radarr',\n  type: 'movie',\n  title: 'Movie 2',\n  subtitle: '2026',\n  date: '2026-11-05',\n  releaseType: 'physical',\n  posterUrl: null,\n}]`, `tvItem`, `movieItem` could not be resolved statically."
+        },
+        "organisms-calendardetails--with-artwork": {
+          "id": "organisms-calendardetails--with-artwork",
+          "name": "With Artwork",
+          "description": "A day containing releases with resolved artwork.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n</script>\n\n<template>\n  <MmCalendarDetails date=\"2026-11-05\" :loading=\"false\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n</script>\n\n<template>\n  <MmCalendarDetails",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": " date=\"2026-11-05\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " :loading=\"false\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "loading"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem, movieItem]`, `images: {\n  'episode-101': createPoster('TV Show 1'),\n  'movie-201': createPoster('Movie 1'),\n}`, `tvItem`, `movieItem`, `createPoster` could not be resolved statically."
+        },
+        "organisms-calendardetails--loading": {
+          "id": "organisms-calendardetails--loading",
+          "name": "Loading",
+          "description": "A loading state.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n\nconst images = {};\n</script>\n\n<template>\n  <MmCalendarDetails date=\"2026-11-05\" :images=\"images\" loading />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n\nconst images = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "images",
+              "text": "{}"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarDetails",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": " date=\"2026-11-05\"",
+              "space": " "
+            },
+            " :images=\"images\"",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "images",
+                "loading"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem, movieItem]`, `tvItem`, `movieItem` could not be resolved statically."
+        },
+        "organisms-calendardetails--invalid-date": {
+          "id": "organisms-calendardetails--invalid-date",
+          "name": "Invalid Date",
+          "description": "Invalid dates are handled without throwing errors.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n\nconst images = {};\n\nconst items = [];\n</script>\n\n<template>\n  <MmCalendarDetails\n    date=\"invalid\"\n    :images=\"images\"\n    :items=\"items\"\n    :loading=\"false\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDetails from './MmCalendarDetails.vue';\n\nconst images = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "images",
+              "text": "{}"
+            },
+            ";\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarDetails",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": "\n    date=\"invalid\"",
+              "space": "\n    "
+            },
+            "\n    :images=\"images\"\n    :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    :loading=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "items",
+                "images",
+                "loading"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

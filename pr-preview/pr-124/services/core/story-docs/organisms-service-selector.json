@@ -1,0 +1,60 @@
+{
+  "components": {
+    "organisms-service-selector": {
+      "id": "organisms-service-selector",
+      "name": "MmServiceSelector",
+      "path": "./src/components/organisms/MmServiceSelector/MmServiceSelector.stories.ts",
+      "stories": {
+        "organisms-service-selector--playground": {
+          "id": "organisms-service-selector--playground",
+          "name": "Playground",
+          "description": "Interactive service selection.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "organisms-service-selector--fresh-install": {
+          "id": "organisms-service-selector--fresh-install",
+          "name": "Fresh Install",
+          "description": "No services have been configured yet.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "organisms-service-selector--partially-configured": {
+          "id": "organisms-service-selector--partially-configured",
+          "name": "Partially Configured",
+          "description": "Some services have saved configuration.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "organisms-service-selector--all-connected": {
+          "id": "organisms-service-selector--all-connected",
+          "name": "All Connected",
+          "description": "All services are connected.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "organisms-service-selector--connection-failed": {
+          "id": "organisms-service-selector--connection-failed",
+          "name": "Connection Failed",
+          "description": "A service has failed its connection test.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "organisms-service-selector--disabled": {
+          "id": "organisms-service-selector--disabled",
+          "name": "Disabled",
+          "description": "All service rows are disabled.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "organisms-service-selector--empty": {
+          "id": "organisms-service-selector--empty",
+          "name": "Empty",
+          "description": "The selector renders an empty group when no services are supplied.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "organisms-service-selector--custom-services": {
+          "id": "organisms-service-selector--custom-services",
+          "name": "Custom Services",
+          "description": "The selector supports services outside MediaManagarr's registry.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

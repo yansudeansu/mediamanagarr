@@ -1,0 +1,42 @@
+{
+  "components": {
+    "templates-settings": {
+      "id": "templates-settings",
+      "name": "MmSettingsTemplate",
+      "path": "./src/components/templates/MmSettingsTemplate/MmSettingsTemplate.stories.ts",
+      "stories": {
+        "templates-settings--playground": {
+          "id": "templates-settings--playground",
+          "name": "Playground",
+          "description": "Interactive example demonstrating how a parent composes\nSettings navigation and content.\n\nAll state is local to Storybook.",
+          "warning": "No static snippet: `setup` references `settingsTabs`, `workspaceOptions`, which the snippet cannot declare."
+        },
+        "templates-settings--navigation-only": {
+          "id": "templates-settings--navigation-only",
+          "name": "Navigation Only",
+          "description": "A Settings layout containing only navigation.",
+          "warning": "No static snippet: `setup` references `settingsTabs`, which the snippet cannot declare."
+        },
+        "templates-settings--content-only": {
+          "id": "templates-settings--content-only",
+          "name": "Content Only",
+          "description": "A Settings layout without navigation.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCard from '../../atoms/MmCard/MmCard.vue';\nimport MmSettingsTemplate from './MmSettingsTemplate.vue';\n</script>\n\n<template>\n  <div style=\"width: 360px\">\n    <mm-settings-template>\n      <mm-card>\n        <h2>General Settings</h2>\n\n        <p>\n          Settings content can be rendered without navigation.\n        </p>\n      </mm-card>\n    </mm-settings-template>\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCard from '../../atoms/MmCard/MmCard.vue';\nimport MmSettingsTemplate from './MmSettingsTemplate.vue';\n</script>\n\n<template>\n  <div style=\"width: 360px\">\n    <mm-settings-template>\n      <mm-card>\n        <h2>General Settings</h2>\n\n        <p>\n          Settings content can be rendered without navigation.\n        </p>\n      </mm-card>\n    </mm-settings-template>\n  </div>\n</template>"
+          ]
+        },
+        "templates-settings--custom-content": {
+          "id": "templates-settings--custom-content",
+          "name": "Custom Content",
+          "description": "Demonstrates that the template can render arbitrary content.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCard from '../../atoms/MmCard/MmCard.vue';\nimport MmSettingsTemplate from './MmSettingsTemplate.vue';\n</script>\n\n<template>\n  <div style=\"width: 360px\">\n    <mm-settings-template>\n      <template #navigation>\n        <nav aria-label=\"Example navigation\">\n          Custom navigation\n        </nav>\n      </template>\n\n      <mm-card>\n        <h2>Custom Settings</h2>\n\n        <p>\n          The template does not require a specific form,\n          service selector, or settings component.\n        </p>\n      </mm-card>\n    </mm-settings-template>\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCard from '../../atoms/MmCard/MmCard.vue';\nimport MmSettingsTemplate from './MmSettingsTemplate.vue';\n</script>\n\n<template>\n  <div style=\"width: 360px\">\n    <mm-settings-template>\n      <template #navigation>\n        <nav aria-label=\"Example navigation\">\n          Custom navigation\n        </nav>\n      </template>\n\n      <mm-card>\n        <h2>Custom Settings</h2>\n\n        <p>\n          The template does not require a specific form,\n          service selector, or settings component.\n        </p>\n      </mm-card>\n    </mm-settings-template>\n  </div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

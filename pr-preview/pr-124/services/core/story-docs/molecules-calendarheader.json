@@ -1,0 +1,93 @@
+{
+  "components": {
+    "molecules-calendarheader": {
+      "id": "molecules-calendarheader",
+      "name": "MmCalendarHeader",
+      "path": "./src/components/molecules/MmCalendarHeader/MmCalendarHeader.stories.ts",
+      "stories": {
+        "molecules-calendarheader--default": {
+          "id": "molecules-calendarheader--default",
+          "name": "Default",
+          "description": "Month navigation with the title centered between the arrows.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarHeader from './MmCalendarHeader.vue';\n</script>\n\n<template>\n  <MmCalendarHeader month=\"2026-11-01\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarHeader from './MmCalendarHeader.vue';\n</script>\n\n<template>\n  <MmCalendarHeader",
+            {
+              "kind": "attr",
+              "arg": "month",
+              "text": " month=\"2026-11-01\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "month"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onPrevious: fn()`, `onNext: fn()` could not be resolved statically."
+        },
+        "molecules-calendarheader--different-month": {
+          "id": "molecules-calendarheader--different-month",
+          "name": "Different Month",
+          "description": "Month navigation showing a different year.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarHeader from './MmCalendarHeader.vue';\n</script>\n\n<template>\n  <MmCalendarHeader month=\"2027-01-01\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarHeader from './MmCalendarHeader.vue';\n</script>\n\n<template>\n  <MmCalendarHeader",
+            {
+              "kind": "attr",
+              "arg": "month",
+              "text": " month=\"2027-01-01\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "month"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onPrevious: fn()`, `onNext: fn()` could not be resolved statically."
+        },
+        "molecules-calendarheader--invalid-month": {
+          "id": "molecules-calendarheader--invalid-month",
+          "name": "Invalid Month",
+          "description": "Gracefully handles an invalid month value.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarHeader from './MmCalendarHeader.vue';\n</script>\n\n<template>\n  <MmCalendarHeader month=\"invalid\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarHeader from './MmCalendarHeader.vue';\n</script>\n\n<template>\n  <MmCalendarHeader",
+            {
+              "kind": "attr",
+              "arg": "month",
+              "text": " month=\"invalid\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "month"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onPrevious: fn()`, `onNext: fn()` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

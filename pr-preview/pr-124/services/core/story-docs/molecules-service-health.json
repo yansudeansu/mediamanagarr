@@ -1,0 +1,198 @@
+{
+  "components": {
+    "molecules-service-health": {
+      "id": "molecules-service-health",
+      "name": "MmServiceHealth",
+      "path": "./src/components/molecules/MmServiceHealth/MmServiceHealth.stories.ts",
+      "stories": {
+        "molecules-service-health--playground": {
+          "id": "molecules-service-health--playground",
+          "name": "Playground",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceHealth from './MmServiceHealth.vue';\n</script>\n\n<template>\n  <MmServiceHealth status=\"not-checked\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceHealth from './MmServiceHealth.vue';\n</script>\n\n<template>\n  <MmServiceHealth",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"not-checked\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "status"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-service-health--not-checked-yet": {
+          "id": "molecules-service-health--not-checked-yet",
+          "name": "Not Checked Yet",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceHealth from './MmServiceHealth.vue';\n</script>\n\n<template>\n  <MmServiceHealth status=\"not-checked\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceHealth from './MmServiceHealth.vue';\n</script>\n\n<template>\n  <MmServiceHealth",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"not-checked\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "status"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-service-health--connected": {
+          "id": "molecules-service-health--connected",
+          "name": "Connected",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceHealth from './MmServiceHealth.vue';\n</script>\n\n<template>\n  <MmServiceHealth lastCheckedLabel=\"31 Oct 2026, 13:00\" status=\"connected\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceHealth from './MmServiceHealth.vue';\n</script>\n\n<template>\n  <MmServiceHealth",
+            {
+              "kind": "attr",
+              "arg": "lastCheckedLabel",
+              "text": " lastCheckedLabel=\"31 Oct 2026, 13:00\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"connected\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "status",
+                "lastCheckedLabel"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-service-health--connection-failed": {
+          "id": "molecules-service-health--connection-failed",
+          "name": "Connection Failed",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceHealth from './MmServiceHealth.vue';\n</script>\n\n<template>\n  <MmServiceHealth\n    error=\"Unable to reach the server. Check the URL and try again.\"\n    lastCheckedLabel=\"31 Oct 2026, 13:00\"\n    status=\"failed\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceHealth from './MmServiceHealth.vue';\n</script>\n\n<template>\n  <MmServiceHealth",
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error=\"Unable to reach the server. Check the URL and try again.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lastCheckedLabel",
+              "text": "\n    lastCheckedLabel=\"31 Oct 2026, 13:00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"failed\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "status",
+                "lastCheckedLabel",
+                "error"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        },
+        "molecules-service-health--connection-failed-without-details": {
+          "id": "molecules-service-health--connection-failed-without-details",
+          "name": "Connection Failed Without Details",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceHealth from './MmServiceHealth.vue';\n</script>\n\n<template>\n  <MmServiceHealth lastCheckedLabel=\"31 Oct 2026, 13:00\" status=\"failed\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceHealth from './MmServiceHealth.vue';\n</script>\n\n<template>\n  <MmServiceHealth",
+            {
+              "kind": "attr",
+              "arg": "lastCheckedLabel",
+              "text": " lastCheckedLabel=\"31 Oct 2026, 13:00\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"failed\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "status",
+                "lastCheckedLabel"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-service-health--connected-without-timestamp": {
+          "id": "molecules-service-health--connected-without-timestamp",
+          "name": "Connected Without Timestamp",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceHealth from './MmServiceHealth.vue';\n</script>\n\n<template>\n  <MmServiceHealth status=\"connected\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceHealth from './MmServiceHealth.vue';\n</script>\n\n<template>\n  <MmServiceHealth",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"connected\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "status"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-service-health--all-states": {
+          "id": "molecules-service-health--all-states",
+          "name": "All States",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceHealth from './MmServiceHealth.vue';\n</script>\n\n<template>\n  <div\n    style=\"\n      display: flex;\n      flex-direction: column;\n      gap: 16px;\n      width: min(420px, 90vw);\n    \"\n  >\n    <mm-service-health\n      status=\"not-checked\"\n    />\n\n    <mm-service-health\n      status=\"connected\"\n      last-checked-label=\"31 Oct 2026, 13:00\"\n    />\n\n    <mm-service-health\n      status=\"failed\"\n      last-checked-label=\"31 Oct 2026, 13:00\"\n      error=\"Unable to reach the server. Check the URL and try again.\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceHealth from './MmServiceHealth.vue';\n</script>\n\n<template>\n  <div\n    style=\"\n      display: flex;\n      flex-direction: column;\n      gap: 16px;\n      width: min(420px, 90vw);\n    \"\n  >\n    <mm-service-health\n      status=\"not-checked\"\n    />\n\n    <mm-service-health\n      status=\"connected\"\n      last-checked-label=\"31 Oct 2026, 13:00\"\n    />\n\n    <mm-service-health\n      status=\"failed\"\n      last-checked-label=\"31 Oct 2026, 13:00\"\n      error=\"Unable to reach the server. Check the URL and try again.\"\n    />\n  </div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

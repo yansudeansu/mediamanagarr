@@ -1,0 +1,37 @@
+{
+  "components": {
+    "molecules-filtergroup": {
+      "id": "molecules-filtergroup",
+      "name": "MmFilterGroup",
+      "path": "./src/components/molecules/MmFilterGroup/MmFilterGroup.stories.ts",
+      "stories": {
+        "molecules-filtergroup--default": {
+          "id": "molecules-filtergroup--default",
+          "name": "Default",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-filtergroup--with-indicators": {
+          "id": "molecules-filtergroup--with-indicators",
+          "name": "With Indicators",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-filtergroup--disabled": {
+          "id": "molecules-filtergroup--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-filtergroup--individual-disabled": {
+          "id": "molecules-filtergroup--individual-disabled",
+          "name": "Individual Disabled",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-filtergroup--many-options": {
+          "id": "molecules-filtergroup--many-options",
+          "name": "Many Options",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

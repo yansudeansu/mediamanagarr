@@ -1,0 +1,393 @@
+{
+  "components": {
+    "molecules-service-card": {
+      "id": "molecules-service-card",
+      "name": "MmServiceCard",
+      "path": "./src/components/molecules/MmServiceCard/MmServiceCard.stories.ts",
+      "stories": {
+        "molecules-service-card--playground": {
+          "id": "molecules-service-card--playground",
+          "name": "Playground",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard\n    :disabled=\"false\"\n    name=\"Example Service\"\n    :selected=\"false\"\n    status=\"not-configured\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    :disabled=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Example Service\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": "\n    :selected=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"not-configured\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "status",
+                "selected",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSelect: fn()` could not be resolved statically."
+        },
+        "molecules-service-card--connected": {
+          "id": "molecules-service-card--connected",
+          "name": "Connected",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard\n    :disabled=\"false\"\n    name=\"Example Service\"\n    :selected=\"false\"\n    status=\"connected\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    :disabled=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Example Service\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": "\n    :selected=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"connected\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "status",
+                "selected",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSelect: fn()` could not be resolved statically."
+        },
+        "molecules-service-card--configured": {
+          "id": "molecules-service-card--configured",
+          "name": "Configured",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard\n    :disabled=\"false\"\n    name=\"Example Service\"\n    :selected=\"false\"\n    status=\"configured\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    :disabled=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Example Service\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": "\n    :selected=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"configured\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "status",
+                "selected",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSelect: fn()` could not be resolved statically."
+        },
+        "molecules-service-card--not-configured": {
+          "id": "molecules-service-card--not-configured",
+          "name": "Not Configured",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard\n    :disabled=\"false\"\n    name=\"Example Service\"\n    :selected=\"false\"\n    status=\"not-configured\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    :disabled=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Example Service\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": "\n    :selected=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"not-configured\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "status",
+                "selected",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSelect: fn()` could not be resolved statically."
+        },
+        "molecules-service-card--failed": {
+          "id": "molecules-service-card--failed",
+          "name": "Failed",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard\n    :disabled=\"false\"\n    name=\"Example Service\"\n    :selected=\"false\"\n    status=\"failed\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    :disabled=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Example Service\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": "\n    :selected=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"failed\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "status",
+                "selected",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSelect: fn()` could not be resolved statically."
+        },
+        "molecules-service-card--selected": {
+          "id": "molecules-service-card--selected",
+          "name": "Selected",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard\n    :disabled=\"false\"\n    name=\"Example Service\"\n    selected\n    status=\"connected\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    :disabled=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Example Service\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": "\n    selected",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"connected\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "status",
+                "selected",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSelect: fn()` could not be resolved statically."
+        },
+        "molecules-service-card--disabled": {
+          "id": "molecules-service-card--disabled",
+          "name": "Disabled",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard\n    disabled\n    name=\"Example Service\"\n    :selected=\"false\"\n    status=\"not-configured\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Example Service\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": "\n    :selected=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"not-configured\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "status",
+                "selected",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSelect: fn()` could not be resolved statically."
+        },
+        "molecules-service-card--long-name": {
+          "id": "molecules-service-card--long-name",
+          "name": "Long Name",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard\n    :disabled=\"false\"\n    name=\"Example Service With an Extremely Long Display Name for Layout Testing\"\n    :selected=\"false\"\n    status=\"connected\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceCard from './MmServiceCard.vue';\n</script>\n\n<template>\n  <MmServiceCard",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    :disabled=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Example Service With an Extremely Long Display Name for Layout Testing\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": "\n    :selected=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"connected\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "status",
+                "selected",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSelect: fn()` could not be resolved statically."
+        },
+        "molecules-service-card--interactive-selection": {
+          "id": "molecules-service-card--interactive-selection",
+          "name": "Interactive Selection",
+          "warning": "No static snippet: the `setup` function could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,3042 @@
+{
+  "components": {
+    "organisms-service-form": {
+      "id": "organisms-service-form",
+      "name": "MmServiceForm",
+      "path": "./src/components/organisms/MmServiceForm/MmServiceForm.stories.ts",
+      "stories": {
+        "organisms-service-form--playground": {
+          "id": "organisms-service-form--playground",
+          "name": "Playground",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      :canReuseSavedKey=\"false\"\n      :configured=\"false\"\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      :removing=\"false\"\n      :testing=\"false\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      :canReuseSavedKey=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      :configured=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userOptions",
+                "usersLoading",
+                "userSaving"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--fresh-install": {
+          "id": "organisms-service-form--fresh-install",
+          "name": "Fresh Install",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      :canReuseSavedKey=\"false\"\n      :configured=\"false\"\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      :removing=\"false\"\n      :testing=\"false\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      :canReuseSavedKey=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      :configured=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userOptions",
+                "usersLoading",
+                "userSaving"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--configured": {
+          "id": "organisms-service-form--configured",
+          "name": "Configured",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      removalNote=\"The selected Jellyfin user will also be cleared.\"\n      :removing=\"false\"\n      selectedUserId=\"user-1\"\n      :testing=\"false\"\n      url=\"https://jellyfin.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"\n      userSelectionLabel=\"Jellyfin User\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removalNote",
+              "text": "\n      removalNote=\"The selected Jellyfin user will also be cleared.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedUserId",
+              "text": "\n      selectedUserId=\"user-1\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://jellyfin.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionHint",
+              "text": "\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionLabel",
+              "text": "\n      userSelectionLabel=\"Jellyfin User\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userSelectionLabel",
+                "userSelectionHint",
+                "userOptions",
+                "selectedUserId",
+                "usersLoading",
+                "userSaving",
+                "removalNote"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--sonarr": {
+          "id": "organisms-service-form--sonarr",
+          "name": "Sonarr",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"TV series management\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Sonarr\"\n      :removing=\"false\"\n      :testing=\"false\"\n      url=\"https://sonarr.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"TV series management\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Sonarr\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://sonarr.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userOptions",
+                "usersLoading",
+                "userSaving"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--health-connected": {
+          "id": "organisms-service-form--health-connected",
+          "name": "Health Connected",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Recently added movies and episodes\"\n      healthLastCheckedLabel=\"October 31, 2026 at 12:00\"\n      healthStatus=\"connected\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      removalNote=\"The selected Jellyfin user will also be cleared.\"\n      :removing=\"false\"\n      selectedUserId=\"user-1\"\n      :testing=\"false\"\n      url=\"https://jellyfin.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"\n      userSelectionLabel=\"Jellyfin User\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthLastCheckedLabel",
+              "text": "\n      healthLastCheckedLabel=\"October 31, 2026 at 12:00\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"connected\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removalNote",
+              "text": "\n      removalNote=\"The selected Jellyfin user will also be cleared.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedUserId",
+              "text": "\n      selectedUserId=\"user-1\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://jellyfin.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionHint",
+              "text": "\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionLabel",
+              "text": "\n      userSelectionLabel=\"Jellyfin User\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "healthLastCheckedLabel",
+                "canReuseSavedKey",
+                "userSelectionLabel",
+                "userSelectionHint",
+                "userOptions",
+                "selectedUserId",
+                "usersLoading",
+                "userSaving",
+                "removalNote"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--health-failed": {
+          "id": "organisms-service-form--health-failed",
+          "name": "Health Failed",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"TV series management\"\n      healthError=\"Unable to reach the Sonarr server.\"\n      healthLastCheckedLabel=\"October 31, 2026 at 12:00\"\n      healthStatus=\"failed\"\n      :loading=\"false\"\n      name=\"Sonarr\"\n      :removing=\"false\"\n      :testing=\"false\"\n      url=\"https://sonarr.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"TV series management\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthError",
+              "text": "\n      healthError=\"Unable to reach the Sonarr server.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthLastCheckedLabel",
+              "text": "\n      healthLastCheckedLabel=\"October 31, 2026 at 12:00\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"failed\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Sonarr\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://sonarr.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "healthLastCheckedLabel",
+                "healthError",
+                "canReuseSavedKey",
+                "userOptions",
+                "usersLoading",
+                "userSaving"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--health-not-checked": {
+          "id": "organisms-service-form--health-not-checked",
+          "name": "Health Not Checked",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Movie management\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Radarr\"\n      :removing=\"false\"\n      :testing=\"false\"\n      url=\"https://radarr.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Movie management\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Radarr\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://radarr.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userOptions",
+                "usersLoading",
+                "userSaving"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--loading": {
+          "id": "organisms-service-form--loading",
+          "name": "Loading",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      loading\n      name=\"Jellyfin\"\n      removalNote=\"The selected Jellyfin user will also be cleared.\"\n      :removing=\"false\"\n      selectedUserId=\"user-1\"\n      :testing=\"false\"\n      url=\"https://jellyfin.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"\n      userSelectionLabel=\"Jellyfin User\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      loading",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removalNote",
+              "text": "\n      removalNote=\"The selected Jellyfin user will also be cleared.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedUserId",
+              "text": "\n      selectedUserId=\"user-1\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://jellyfin.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionHint",
+              "text": "\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionLabel",
+              "text": "\n      userSelectionLabel=\"Jellyfin User\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userSelectionLabel",
+                "userSelectionHint",
+                "userOptions",
+                "selectedUserId",
+                "usersLoading",
+                "userSaving",
+                "removalNote"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--connection-success": {
+          "id": "organisms-service-form--connection-success",
+          "name": "Connection Success",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      removalNote=\"The selected Jellyfin user will also be cleared.\"\n      :removing=\"false\"\n      selectedUserId=\"user-1\"\n      success=\"Connected to Jellyfin successfully.\"\n      :testing=\"false\"\n      url=\"https://jellyfin.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"\n      userSelectionLabel=\"Jellyfin User\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removalNote",
+              "text": "\n      removalNote=\"The selected Jellyfin user will also be cleared.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedUserId",
+              "text": "\n      selectedUserId=\"user-1\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "success",
+              "text": "\n      success=\"Connected to Jellyfin successfully.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://jellyfin.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionHint",
+              "text": "\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionLabel",
+              "text": "\n      userSelectionLabel=\"Jellyfin User\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "success",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userSelectionLabel",
+                "userSelectionHint",
+                "userOptions",
+                "selectedUserId",
+                "usersLoading",
+                "userSaving",
+                "removalNote"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--connection-error": {
+          "id": "organisms-service-form--connection-error",
+          "name": "Connection Error",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Movie management\"\n      error=\"Could not reach the server.\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Radarr\"\n      :removing=\"false\"\n      :testing=\"false\"\n      url=\"https://radarr.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Movie management\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n      error=\"Could not reach the server.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Radarr\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://radarr.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "error",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userOptions",
+                "usersLoading",
+                "userSaving"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--ready-to-test": {
+          "id": "organisms-service-form--ready-to-test",
+          "name": "Ready To Test",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"TV series management\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Sonarr\"\n      :removing=\"false\"\n      :testing=\"false\"\n      url=\"https://sonarr.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"TV series management\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Sonarr\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://sonarr.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userOptions",
+                "usersLoading",
+                "userSaving"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--testing-connection": {
+          "id": "organisms-service-form--testing-connection",
+          "name": "Testing Connection",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      removalNote=\"The selected Jellyfin user will also be cleared.\"\n      :removing=\"false\"\n      selectedUserId=\"user-1\"\n      testing\n      url=\"https://jellyfin.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"\n      userSelectionLabel=\"Jellyfin User\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removalNote",
+              "text": "\n      removalNote=\"The selected Jellyfin user will also be cleared.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedUserId",
+              "text": "\n      selectedUserId=\"user-1\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      testing",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://jellyfin.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionHint",
+              "text": "\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionLabel",
+              "text": "\n      userSelectionLabel=\"Jellyfin User\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userSelectionLabel",
+                "userSelectionHint",
+                "userOptions",
+                "selectedUserId",
+                "usersLoading",
+                "userSaving",
+                "removalNote"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--test-connection-success": {
+          "id": "organisms-service-form--test-connection-success",
+          "name": "Test Connection Success",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"TV series management\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Sonarr\"\n      :removing=\"false\"\n      success=\"Connected to Sonarr successfully.\"\n      :testing=\"false\"\n      url=\"https://sonarr.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"TV series management\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Sonarr\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "success",
+              "text": "\n      success=\"Connected to Sonarr successfully.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://sonarr.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "success",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userOptions",
+                "usersLoading",
+                "userSaving"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--test-connection-failed": {
+          "id": "organisms-service-form--test-connection-failed",
+          "name": "Test Connection Failed",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Movie management\"\n      error=\"The server is temporarily unavailable (HTTP 503). Please try again later.\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Radarr\"\n      :removing=\"false\"\n      :testing=\"false\"\n      url=\"https://radarr.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Movie management\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n      error=\"The server is temporarily unavailable (HTTP 503). Please try again later.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Radarr\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://radarr.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "error",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userOptions",
+                "usersLoading",
+                "userSaving"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--test-connection-rate-limited": {
+          "id": "organisms-service-form--test-connection-rate-limited",
+          "name": "Test Connection Rate Limited",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Media requests\"\n      error=\"The service is receiving too many requests. Please try again later.\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Seerr\"\n      :removing=\"false\"\n      :testing=\"false\"\n      url=\"https://seerr.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Media requests\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n      error=\"The service is receiving too many requests. Please try again later.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Seerr\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://seerr.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "error",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userOptions",
+                "usersLoading",
+                "userSaving"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--test-connection-unavailable": {
+          "id": "organisms-service-form--test-connection-unavailable",
+          "name": "Test Connection Unavailable",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      :canReuseSavedKey=\"false\"\n      configured\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      :removing=\"false\"\n      :testing=\"false\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      :canReuseSavedKey=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userOptions",
+                "usersLoading",
+                "userSaving"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--removal-confirmation": {
+          "id": "organisms-service-form--removal-confirmation",
+          "name": "Removal Confirmation",
+          "description": "Opens the removal confirmation so its appearance can be inspected directly.\nUses the public button interaction rather than component internals.",
+          "warning": "No static snippet: the `setup` function could not be read statically."
+        },
+        "organisms-service-form--removing": {
+          "id": "organisms-service-form--removing",
+          "name": "Removing",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      removalNote=\"The selected Jellyfin user will also be cleared.\"\n      removing\n      selectedUserId=\"user-1\"\n      :testing=\"false\"\n      url=\"https://jellyfin.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"\n      userSelectionLabel=\"Jellyfin User\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removalNote",
+              "text": "\n      removalNote=\"The selected Jellyfin user will also be cleared.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      removing",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedUserId",
+              "text": "\n      selectedUserId=\"user-1\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://jellyfin.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionHint",
+              "text": "\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionLabel",
+              "text": "\n      userSelectionLabel=\"Jellyfin User\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userSelectionLabel",
+                "userSelectionHint",
+                "userOptions",
+                "selectedUserId",
+                "usersLoading",
+                "userSaving",
+                "removalNote"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--removal-success": {
+          "id": "organisms-service-form--removal-success",
+          "name": "Removal Success",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      :canReuseSavedKey=\"false\"\n      :configured=\"false\"\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      :removing=\"false\"\n      success=\"Jellyfin server removed successfully.\"\n      :testing=\"false\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      :canReuseSavedKey=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      :configured=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "success",
+              "text": "\n      success=\"Jellyfin server removed successfully.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "success",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userOptions",
+                "usersLoading",
+                "userSaving"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--removal-error": {
+          "id": "organisms-service-form--removal-error",
+          "name": "Removal Error",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"TV series management\"\n      error=\"Unable to remove server.\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Sonarr\"\n      :removing=\"false\"\n      :testing=\"false\"\n      url=\"https://sonarr.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"TV series management\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n      error=\"Unable to remove server.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Sonarr\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://sonarr.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "error",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userOptions",
+                "usersLoading",
+                "userSaving"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--jellyfin-user-selected": {
+          "id": "organisms-service-form--jellyfin-user-selected",
+          "name": "Jellyfin User Selected",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      removalNote=\"The selected Jellyfin user will also be cleared.\"\n      :removing=\"false\"\n      selectedUserId=\"user-2\"\n      :testing=\"false\"\n      url=\"https://jellyfin.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"\n      userSelectionLabel=\"Jellyfin User\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removalNote",
+              "text": "\n      removalNote=\"The selected Jellyfin user will also be cleared.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedUserId",
+              "text": "\n      selectedUserId=\"user-2\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://jellyfin.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionHint",
+              "text": "\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionLabel",
+              "text": "\n      userSelectionLabel=\"Jellyfin User\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userSelectionLabel",
+                "userSelectionHint",
+                "userOptions",
+                "selectedUserId",
+                "usersLoading",
+                "userSaving",
+                "removalNote"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--jellyfin-users-loading": {
+          "id": "organisms-service-form--jellyfin-users-loading",
+          "name": "Jellyfin Users Loading",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      removalNote=\"The selected Jellyfin user will also be cleared.\"\n      :removing=\"false\"\n      selectedUserId=\"user-1\"\n      :testing=\"false\"\n      url=\"https://jellyfin.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"\n      userSelectionLabel=\"Jellyfin User\"\n      usersLoading\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removalNote",
+              "text": "\n      removalNote=\"The selected Jellyfin user will also be cleared.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedUserId",
+              "text": "\n      selectedUserId=\"user-1\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://jellyfin.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionHint",
+              "text": "\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionLabel",
+              "text": "\n      userSelectionLabel=\"Jellyfin User\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      usersLoading",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userSelectionLabel",
+                "userSelectionHint",
+                "userOptions",
+                "selectedUserId",
+                "usersLoading",
+                "userSaving",
+                "removalNote"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--jellyfin-users-error": {
+          "id": "organisms-service-form--jellyfin-users-error",
+          "name": "Jellyfin Users Error",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      removalNote=\"The selected Jellyfin user will also be cleared.\"\n      :removing=\"false\"\n      selectedUserId=\"user-1\"\n      :testing=\"false\"\n      url=\"https://jellyfin.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"\n      userSelectionLabel=\"Jellyfin User\"\n      usersError=\"Unable to load Jellyfin users: HTTP 403.\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removalNote",
+              "text": "\n      removalNote=\"The selected Jellyfin user will also be cleared.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedUserId",
+              "text": "\n      selectedUserId=\"user-1\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://jellyfin.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionHint",
+              "text": "\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionLabel",
+              "text": "\n      userSelectionLabel=\"Jellyfin User\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersError",
+              "text": "\n      usersError=\"Unable to load Jellyfin users: HTTP 403.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userSelectionLabel",
+                "userSelectionHint",
+                "userOptions",
+                "selectedUserId",
+                "usersLoading",
+                "userSaving",
+                "usersError",
+                "removalNote"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--jellyfin-user-saving": {
+          "id": "organisms-service-form--jellyfin-user-saving",
+          "name": "Jellyfin User Saving",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      removalNote=\"The selected Jellyfin user will also be cleared.\"\n      :removing=\"false\"\n      selectedUserId=\"user-1\"\n      :testing=\"false\"\n      url=\"https://jellyfin.example.com\"\n      :userOptions=\"userOptions\"\n      userSaving\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"\n      userSelectionLabel=\"Jellyfin User\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removalNote",
+              "text": "\n      removalNote=\"The selected Jellyfin user will also be cleared.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedUserId",
+              "text": "\n      selectedUserId=\"user-1\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://jellyfin.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      userSaving",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionHint",
+              "text": "\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionLabel",
+              "text": "\n      userSelectionLabel=\"Jellyfin User\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userSelectionLabel",
+                "userSelectionHint",
+                "userOptions",
+                "selectedUserId",
+                "usersLoading",
+                "userSaving",
+                "removalNote"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--jellyfin-user-saved": {
+          "id": "organisms-service-form--jellyfin-user-saved",
+          "name": "Jellyfin User Saved",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      removalNote=\"The selected Jellyfin user will also be cleared.\"\n      :removing=\"false\"\n      selectedUserId=\"user-2\"\n      :testing=\"false\"\n      url=\"https://jellyfin.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"\n      userSelectionLabel=\"Jellyfin User\"\n      :usersLoading=\"false\"\n      userSuccess=\"Jellyfin user saved successfully.\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removalNote",
+              "text": "\n      removalNote=\"The selected Jellyfin user will also be cleared.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedUserId",
+              "text": "\n      selectedUserId=\"user-2\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://jellyfin.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionHint",
+              "text": "\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionLabel",
+              "text": "\n      userSelectionLabel=\"Jellyfin User\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSuccess",
+              "text": "\n      userSuccess=\"Jellyfin user saved successfully.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userSelectionLabel",
+                "userSelectionHint",
+                "userOptions",
+                "selectedUserId",
+                "usersLoading",
+                "userSaving",
+                "userSuccess",
+                "removalNote"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        },
+        "organisms-service-form--jellyfin-user-save-error": {
+          "id": "organisms-service-form--jellyfin-user-save-error",
+          "name": "Jellyfin User Save Error",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = [\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n];\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form\n      canReuseSavedKey\n      configured\n      description=\"Recently added movies and episodes\"\n      healthStatus=\"not-checked\"\n      :loading=\"false\"\n      name=\"Jellyfin\"\n      removalNote=\"The selected Jellyfin user will also be cleared.\"\n      :removing=\"false\"\n      selectedUserId=\"user-1\"\n      :testing=\"false\"\n      url=\"https://jellyfin.example.com\"\n      :userOptions=\"userOptions\"\n      :userSaving=\"false\"\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"\n      userSelectionLabel=\"Jellyfin User\"\n      usersError=\"Unable to save Jellyfin user.\"\n      :usersLoading=\"false\"\n    />\n  </div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmServiceForm from './MmServiceForm.vue';\n\nconst userOptions = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "userOptions",
+              "text": "[\n  { label: 'Test User 1', value: 'user-1' },\n  { label: 'Test User 2', value: 'user-2' },\n  { label: 'Test User 3', value: 'user-3' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <div style=\"width: min(420px, 90vw)\">\n    <mm-service-form",
+            {
+              "kind": "attr",
+              "arg": "canReuseSavedKey",
+              "text": "\n      canReuseSavedKey",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "configured",
+              "text": "\n      configured",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n      description=\"Recently added movies and episodes\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "healthStatus",
+              "text": "\n      healthStatus=\"not-checked\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n      :loading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"Jellyfin\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removalNote",
+              "text": "\n      removalNote=\"The selected Jellyfin user will also be cleared.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "removing",
+              "text": "\n      :removing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedUserId",
+              "text": "\n      selectedUserId=\"user-1\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "testing",
+              "text": "\n      :testing=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n      url=\"https://jellyfin.example.com\"",
+              "space": "\n      "
+            },
+            "\n      :userOptions=\"userOptions\"",
+            {
+              "kind": "attr",
+              "arg": "userSaving",
+              "text": "\n      :userSaving=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionHint",
+              "text": "\n      userSelectionHint=\"Select the Jellyfin user whose library should be displayed.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "userSelectionLabel",
+              "text": "\n      userSelectionLabel=\"Jellyfin User\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersError",
+              "text": "\n      usersError=\"Unable to save Jellyfin user.\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "usersLoading",
+              "text": "\n      :usersLoading=\"false\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "url",
+                "configured",
+                "loading",
+                "testing",
+                "removing",
+                "healthStatus",
+                "canReuseSavedKey",
+                "userSelectionLabel",
+                "userSelectionHint",
+                "userOptions",
+                "selectedUserId",
+                "usersLoading",
+                "userSaving",
+                "usersError",
+                "removalNote"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </div>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onConnect: fn()`, `onTestConnection: fn()`, `onRemove: fn()`, `onSelectUser: fn()`, `onEdit: fn()` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

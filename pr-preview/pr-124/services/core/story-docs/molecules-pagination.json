@@ -1,0 +1,42 @@
+{
+  "components": {
+    "molecules-pagination": {
+      "id": "molecules-pagination",
+      "name": "MmPagination",
+      "path": "./src/components/molecules/MmPagination/MmPagination.stories.ts",
+      "stories": {
+        "molecules-pagination--default": {
+          "id": "molecules-pagination--default",
+          "name": "Default",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-pagination--first-page": {
+          "id": "molecules-pagination--first-page",
+          "name": "First Page",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-pagination--middle-page": {
+          "id": "molecules-pagination--middle-page",
+          "name": "Middle Page",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-pagination--last-page": {
+          "id": "molecules-pagination--last-page",
+          "name": "Last Page",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-pagination--single-page": {
+          "id": "molecules-pagination--single-page",
+          "name": "Single Page",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-pagination--many-pages": {
+          "id": "molecules-pagination--many-pages",
+          "name": "Many Pages",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

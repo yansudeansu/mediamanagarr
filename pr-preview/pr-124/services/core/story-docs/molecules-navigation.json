@@ -1,0 +1,269 @@
+{
+  "components": {
+    "molecules-navigation": {
+      "id": "molecules-navigation",
+      "name": "MmNavigation",
+      "path": "./src/components/molecules/MmNavigation/MmNavigation.stories.ts",
+      "stories": {
+        "molecules-navigation--playground": {
+          "id": "molecules-navigation--playground",
+          "name": "Playground",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-navigation--overview": {
+          "id": "molecules-navigation--overview",
+          "name": "Overview",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmNavigation from './MmNavigation.vue';\n\nconst items = [\n  { id: 'overview', label: 'Overview' },\n  { id: 'activity', label: 'Activity' },\n  { id: 'library', label: 'Library' },\n];\n</script>\n\n<template>\n  <MmNavigation activeView=\"overview\" :items=\"items\" label=\"Main navigation\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmNavigation from './MmNavigation.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[\n  { id: 'overview', label: 'Overview' },\n  { id: 'activity', label: 'Activity' },\n  { id: 'library', label: 'Library' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <MmNavigation",
+            {
+              "kind": "attr",
+              "arg": "activeView",
+              "text": " activeView=\"overview\"",
+              "space": " "
+            },
+            " :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Main navigation\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "activeView",
+                "items",
+                "label"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onNavigate: fn()` could not be resolved statically."
+        },
+        "molecules-navigation--activity": {
+          "id": "molecules-navigation--activity",
+          "name": "Activity",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmNavigation from './MmNavigation.vue';\n\nconst items = [\n  { id: 'overview', label: 'Overview' },\n  { id: 'activity', label: 'Activity' },\n  { id: 'library', label: 'Library' },\n];\n</script>\n\n<template>\n  <MmNavigation activeView=\"activity\" :items=\"items\" label=\"Main navigation\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmNavigation from './MmNavigation.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[\n  { id: 'overview', label: 'Overview' },\n  { id: 'activity', label: 'Activity' },\n  { id: 'library', label: 'Library' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <MmNavigation",
+            {
+              "kind": "attr",
+              "arg": "activeView",
+              "text": " activeView=\"activity\"",
+              "space": " "
+            },
+            " :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Main navigation\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "activeView",
+                "items",
+                "label"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onNavigate: fn()` could not be resolved statically."
+        },
+        "molecules-navigation--library": {
+          "id": "molecules-navigation--library",
+          "name": "Library",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmNavigation from './MmNavigation.vue';\n\nconst items = [\n  { id: 'overview', label: 'Overview' },\n  { id: 'activity', label: 'Activity' },\n  { id: 'library', label: 'Library' },\n];\n</script>\n\n<template>\n  <MmNavigation activeView=\"library\" :items=\"items\" label=\"Main navigation\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmNavigation from './MmNavigation.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[\n  { id: 'overview', label: 'Overview' },\n  { id: 'activity', label: 'Activity' },\n  { id: 'library', label: 'Library' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <MmNavigation",
+            {
+              "kind": "attr",
+              "arg": "activeView",
+              "text": " activeView=\"library\"",
+              "space": " "
+            },
+            " :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Main navigation\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "activeView",
+                "items",
+                "label"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onNavigate: fn()` could not be resolved statically."
+        },
+        "molecules-navigation--extended-navigation": {
+          "id": "molecules-navigation--extended-navigation",
+          "name": "Extended Navigation",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmNavigation from './MmNavigation.vue';\n\nconst items = [\n  { id: 'dashboard', label: 'Dashboard' },\n  { id: 'projects', label: 'Projects' },\n  { id: 'reports', label: 'Reports' },\n  { id: 'settings', label: 'Settings' },\n];\n</script>\n\n<template>\n  <MmNavigation activeView=\"dashboard\" :items=\"items\" label=\"Main navigation\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmNavigation from './MmNavigation.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[\n  { id: 'dashboard', label: 'Dashboard' },\n  { id: 'projects', label: 'Projects' },\n  { id: 'reports', label: 'Reports' },\n  { id: 'settings', label: 'Settings' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <MmNavigation",
+            {
+              "kind": "attr",
+              "arg": "activeView",
+              "text": " activeView=\"dashboard\"",
+              "space": " "
+            },
+            " :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Main navigation\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "activeView",
+                "items",
+                "label"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onNavigate: fn()` could not be resolved statically."
+        },
+        "molecules-navigation--disabled-item": {
+          "id": "molecules-navigation--disabled-item",
+          "name": "Disabled Item",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmNavigation from './MmNavigation.vue';\n\nconst items = [\n  { id: 'overview', label: 'Overview' },\n  { id: 'activity', label: 'Activity', disabled: true },\n  { id: 'library', label: 'Library' },\n];\n</script>\n\n<template>\n  <MmNavigation activeView=\"overview\" :items=\"items\" label=\"Main navigation\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmNavigation from './MmNavigation.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[\n  { id: 'overview', label: 'Overview' },\n  { id: 'activity', label: 'Activity', disabled: true },\n  { id: 'library', label: 'Library' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <MmNavigation",
+            {
+              "kind": "attr",
+              "arg": "activeView",
+              "text": " activeView=\"overview\"",
+              "space": " "
+            },
+            " :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Main navigation\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "activeView",
+                "items",
+                "label"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onNavigate: fn()` could not be resolved statically."
+        },
+        "molecules-navigation--custom-label": {
+          "id": "molecules-navigation--custom-label",
+          "name": "Custom Label",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmNavigation from './MmNavigation.vue';\n\nconst items = [\n  { id: 'overview', label: 'Overview' },\n  { id: 'activity', label: 'Activity' },\n  { id: 'library', label: 'Library' },\n];\n</script>\n\n<template>\n  <MmNavigation activeView=\"overview\" :items=\"items\" label=\"Library sections\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmNavigation from './MmNavigation.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[\n  { id: 'overview', label: 'Overview' },\n  { id: 'activity', label: 'Activity' },\n  { id: 'library', label: 'Library' },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <MmNavigation",
+            {
+              "kind": "attr",
+              "arg": "activeView",
+              "text": " activeView=\"overview\"",
+              "space": " "
+            },
+            " :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Library sections\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "activeView",
+                "items",
+                "label"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onNavigate: fn()` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

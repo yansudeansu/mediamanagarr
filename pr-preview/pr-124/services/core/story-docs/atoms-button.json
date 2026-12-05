@@ -1,0 +1,108 @@
+{
+  "components": {
+    "atoms-button": {
+      "id": "atoms-button",
+      "name": "MmButton",
+      "path": "./src/components/atoms/MmButton/MmButton.stories.ts",
+      "stories": {
+        "atoms-button--playground": {
+          "id": "atoms-button--playground",
+          "name": "Playground",
+          "description": "Interactive playground.\nChange props using Storybook's Controls panel.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--primary": {
+          "id": "atoms-button--primary",
+          "name": "Primary",
+          "description": "Primary actions, such as saving settings.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--secondary": {
+          "id": "atoms-button--secondary",
+          "name": "Secondary",
+          "description": "Standard actions, such as refreshing data.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--danger": {
+          "id": "atoms-button--danger",
+          "name": "Danger",
+          "description": "Destructive actions, such as removing a torrent.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--ghost": {
+          "id": "atoms-button--ghost",
+          "name": "Ghost",
+          "description": "Subtle actions, such as dismissing a notification.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--pagination": {
+          "id": "atoms-button--pagination",
+          "name": "Pagination",
+          "description": "Pagination page button.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--pagination-active": {
+          "id": "atoms-button--pagination-active",
+          "name": "Pagination Active",
+          "description": "Active pagination page.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--small": {
+          "id": "atoms-button--small",
+          "name": "Small",
+          "description": "Compact buttons for cards and toolbars.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--disabled": {
+          "id": "atoms-button--disabled",
+          "name": "Disabled",
+          "description": "A disabled button cannot be activated.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--loading": {
+          "id": "atoms-button--loading",
+          "name": "Loading",
+          "description": "Loading buttons show progress and prevent repeated clicks.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--full-width": {
+          "id": "atoms-button--full-width",
+          "name": "Full Width",
+          "description": "Full-width buttons, useful in settings forms.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--with-icon": {
+          "id": "atoms-button--with-icon",
+          "name": "With Icon",
+          "description": "Button with an icon and text label.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--icon-only": {
+          "id": "atoms-button--icon-only",
+          "name": "Icon Only",
+          "description": "Square icon-only button.\n\nThe icon is decorative. The button receives an accessible name.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--small-icon-only": {
+          "id": "atoms-button--small-icon-only",
+          "name": "Small Icon Only",
+          "description": "Compact icon-only button for toolbars.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--loading-with-icon": {
+          "id": "atoms-button--loading-with-icon",
+          "name": "Loading With Icon",
+          "description": "Loading replaces the icon with a spinner.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        },
+        "atoms-button--loading-icon-only": {
+          "id": "atoms-button--loading-icon-only",
+          "name": "Loading Icon Only",
+          "description": "Icon-only loading state.",
+          "warning": "No static snippet: the story template could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

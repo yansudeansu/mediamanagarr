@@ -1,0 +1,179 @@
+{
+  "components": {
+    "molecules-quickaccess": {
+      "id": "molecules-quickaccess",
+      "name": "MmQuickAccess",
+      "path": "./src/components/molecules/MmQuickAccess/MmQuickAccess.stories.ts",
+      "stories": {
+        "molecules-quickaccess--playground": {
+          "id": "molecules-quickaccess--playground",
+          "name": "Playground",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmQuickAccess from './MmQuickAccess.vue';\n\nconst items = [\n  {\n    id: 'dashboard',\n    label: 'Dashboard',\n    href: 'https://example.com/dashboard',\n  },\n  {\n    id: 'reports',\n    label: 'Reports',\n    href: 'https://example.com/reports',\n  },\n  {\n    id: 'documentation',\n    label: 'Documentation',\n    href: 'https://docs.example.com',\n  },\n];\n</script>\n\n<template>\n  <MmQuickAccess :items=\"items\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmQuickAccess from './MmQuickAccess.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[\n  {\n    id: 'dashboard',\n    label: 'Dashboard',\n    href: 'https://example.com/dashboard',\n  },\n  {\n    id: 'reports',\n    label: 'Reports',\n    href: 'https://example.com/reports',\n  },\n  {\n    id: 'documentation',\n    label: 'Documentation',\n    href: 'https://docs.example.com',\n  },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <MmQuickAccess :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSettings: fn()` could not be resolved statically."
+        },
+        "molecules-quickaccess--default": {
+          "id": "molecules-quickaccess--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmQuickAccess from './MmQuickAccess.vue';\n\nconst items = [\n  {\n    id: 'dashboard',\n    label: 'Dashboard',\n    href: 'https://example.com/dashboard',\n  },\n  {\n    id: 'reports',\n    label: 'Reports',\n    href: 'https://example.com/reports',\n  },\n  {\n    id: 'documentation',\n    label: 'Documentation',\n    href: 'https://docs.example.com',\n  },\n];\n</script>\n\n<template>\n  <MmQuickAccess :items=\"items\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmQuickAccess from './MmQuickAccess.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[\n  {\n    id: 'dashboard',\n    label: 'Dashboard',\n    href: 'https://example.com/dashboard',\n  },\n  {\n    id: 'reports',\n    label: 'Reports',\n    href: 'https://example.com/reports',\n  },\n  {\n    id: 'documentation',\n    label: 'Documentation',\n    href: 'https://docs.example.com',\n  },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <MmQuickAccess :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSettings: fn()` could not be resolved statically."
+        },
+        "molecules-quickaccess--single-link": {
+          "id": "molecules-quickaccess--single-link",
+          "name": "Single Link",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmQuickAccess from './MmQuickAccess.vue';\n\nconst items = [\n  {\n    id: 'dashboard',\n    label: 'Dashboard',\n    href: 'https://example.com/dashboard',\n  },\n];\n</script>\n\n<template>\n  <MmQuickAccess :items=\"items\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmQuickAccess from './MmQuickAccess.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[\n  {\n    id: 'dashboard',\n    label: 'Dashboard',\n    href: 'https://example.com/dashboard',\n  },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <MmQuickAccess :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSettings: fn()` could not be resolved statically."
+        },
+        "molecules-quickaccess--multiple-links": {
+          "id": "molecules-quickaccess--multiple-links",
+          "name": "Multiple Links",
+          "warning": "No static snippet: `items: [\n  ...defaultItems,\n  {\n    id: 'projects',\n    label: 'Projects',\n    href: 'https://example.com/projects',\n  },\n  {\n    id: 'analytics',\n    label: 'Analytics',\n    href: 'https://example.com/analytics',\n  },\n]`, `onSettings: fn()`, `defaultItems` could not be resolved statically."
+        },
+        "molecules-quickaccess--no-links": {
+          "id": "molecules-quickaccess--no-links",
+          "name": "No Links",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmQuickAccess from './MmQuickAccess.vue';\n\nconst items = [];\n</script>\n\n<template>\n  <MmQuickAccess :items=\"items\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmQuickAccess from './MmQuickAccess.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <MmQuickAccess :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSettings: fn()` could not be resolved statically."
+        },
+        "molecules-quickaccess--custom-links": {
+          "id": "molecules-quickaccess--custom-links",
+          "name": "Custom Links",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmQuickAccess from './MmQuickAccess.vue';\n\nconst items = [\n  {\n    id: 'design-system',\n    label: 'Design System',\n    href: 'https://example.com/design-system',\n  },\n  {\n    id: 'api-reference',\n    label: 'API Reference',\n    href: 'https://example.com/api',\n  },\n  {\n    id: 'support',\n    label: 'Support Center',\n    href: 'https://example.com/support',\n  },\n];\n</script>\n\n<template>\n  <MmQuickAccess :items=\"items\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmQuickAccess from './MmQuickAccess.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[\n  {\n    id: 'design-system',\n    label: 'Design System',\n    href: 'https://example.com/design-system',\n  },\n  {\n    id: 'api-reference',\n    label: 'API Reference',\n    href: 'https://example.com/api',\n  },\n  {\n    id: 'support',\n    label: 'Support Center',\n    href: 'https://example.com/support',\n  },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <MmQuickAccess :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSettings: fn()` could not be resolved statically."
+        },
+        "molecules-quickaccess--long-labels": {
+          "id": "molecules-quickaccess--long-labels",
+          "name": "Long Labels",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmQuickAccess from './MmQuickAccess.vue';\n\nconst items = [\n  {\n    id: 'documentation',\n    label: 'Comprehensive Documentation and Developer Resources',\n    href: 'https://example.com/documentation',\n  },\n  {\n    id: 'settings-guide',\n    label: 'Advanced Configuration and Administration Guide',\n    href: 'https://example.com/settings-guide',\n  },\n];\n</script>\n\n<template>\n  <MmQuickAccess :items=\"items\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmQuickAccess from './MmQuickAccess.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[\n  {\n    id: 'documentation',\n    label: 'Comprehensive Documentation and Developer Resources',\n    href: 'https://example.com/documentation',\n  },\n  {\n    id: 'settings-guide',\n    label: 'Advanced Configuration and Administration Guide',\n    href: 'https://example.com/settings-guide',\n  },\n]"
+            },
+            ";\n</script>\n\n<template>\n  <MmQuickAccess :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSettings: fn()` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

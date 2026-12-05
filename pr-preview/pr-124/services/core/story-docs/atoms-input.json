@@ -1,0 +1,60 @@
+{
+  "components": {
+    "atoms-input": {
+      "id": "atoms-input",
+      "name": "MmInput",
+      "path": "./src/components/atoms/MmInput/MmInput.stories.ts",
+      "stories": {
+        "atoms-input--playground": {
+          "id": "atoms-input--playground",
+          "name": "Playground",
+          "description": "Interactive playground for input properties.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-input--default": {
+          "id": "atoms-input--default",
+          "name": "Default",
+          "description": "Standard text input.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-input--url": {
+          "id": "atoms-input--url",
+          "name": "Url",
+          "description": "URL input with native URL validation.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-input--password": {
+          "id": "atoms-input--password",
+          "name": "Password",
+          "description": "Password input with masked characters.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-input--with-hint": {
+          "id": "atoms-input--with-hint",
+          "name": "With Hint",
+          "description": "Helper text provides additional guidance.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-input--with-error": {
+          "id": "atoms-input--with-error",
+          "name": "With Error",
+          "description": "Validation errors are announced to assistive technology.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-input--required": {
+          "id": "atoms-input--required",
+          "name": "Required",
+          "description": "Required fields display a visual indicator.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-input--disabled": {
+          "id": "atoms-input--disabled",
+          "name": "Disabled",
+          "description": "Disabled inputs cannot be edited.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,364 @@
+{
+  "components": {
+    "organisms-calendargrid": {
+      "id": "organisms-calendargrid",
+      "name": "MmCalendarGrid",
+      "path": "./src/components/organisms/MmCalendarGrid/MmCalendarGrid.stories.ts",
+      "stories": {
+        "organisms-calendargrid--default": {
+          "id": "organisms-calendargrid--default",
+          "name": "Default",
+          "description": "Hover over November 5, 12, or 20 to see the custom tooltip.\nDates can also be focused using the keyboard.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n</script>\n\n<template>\n  <MmCalendarGrid\n    month=\"2026-11-01\"\n    selectedDate=\"2026-11-05\"\n    today=\"2026-11-12\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n</script>\n\n<template>\n  <MmCalendarGrid",
+            {
+              "kind": "attr",
+              "arg": "month",
+              "text": "\n    month=\"2026-11-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedDate",
+              "text": "\n    selectedDate=\"2026-11-05\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n    today=\"2026-11-12\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "month",
+                "selectedDate",
+                "today"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem, movieItem, {\n  id: 'episode-102',\n  source: 'sonarr',\n  type: 'tv',\n  title: 'TV Show 2',\n  subtitle: 'S01E01 · Episode 1',\n  date: '2026-11-12',\n  releaseType: 'air',\n  posterUrl: null,\n}, {\n  id: 'movie-202',\n  source: 'radarr',\n  type: 'movie',\n  title: 'Movie 2',\n  subtitle: '2026',\n  date: '2026-11-20',\n  releaseType: 'physical',\n  posterUrl: null,\n}, {\n  id: 'episode-103',\n  source: 'sonarr',\n  type: 'tv',\n  title: 'TV Show 3',\n  subtitle: 'S01E02 · Episode 2',\n  date: '2026-10-29',\n  releaseType: 'air',\n  posterUrl: null,\n}]`, `tvItem`, `movieItem` could not be resolved statically."
+        },
+        "organisms-calendargrid--empty": {
+          "id": "organisms-calendargrid--empty",
+          "name": "Empty",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n\nconst items = [];\n</script>\n\n<template>\n  <MmCalendarGrid\n    :items=\"items\"\n    month=\"2026-11-01\"\n    :selectedDate=\"null\"\n    today=\"2026-11-12\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarGrid\n    :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "month",
+              "text": "\n    month=\"2026-11-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedDate",
+              "text": "\n    :selectedDate=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n    today=\"2026-11-12\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "month",
+                "selectedDate",
+                "today",
+                "items"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        },
+        "organisms-calendargrid--six-weeks": {
+          "id": "organisms-calendargrid--six-weeks",
+          "name": "Six Weeks",
+          "description": "November 2026 requires six calendar rows.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n</script>\n\n<template>\n  <MmCalendarGrid\n    month=\"2026-11-01\"\n    selectedDate=\"2026-11-05\"\n    today=\"2026-11-12\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n</script>\n\n<template>\n  <MmCalendarGrid",
+            {
+              "kind": "attr",
+              "arg": "month",
+              "text": "\n    month=\"2026-11-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedDate",
+              "text": "\n    selectedDate=\"2026-11-05\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n    today=\"2026-11-12\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "month",
+                "selectedDate",
+                "today"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem, movieItem, {\n  id: 'episode-102',\n  source: 'sonarr',\n  type: 'tv',\n  title: 'TV Show 2',\n  subtitle: 'S01E01 · Episode 1',\n  date: '2026-11-12',\n  releaseType: 'air',\n  posterUrl: null,\n}, {\n  id: 'movie-202',\n  source: 'radarr',\n  type: 'movie',\n  title: 'Movie 2',\n  subtitle: '2026',\n  date: '2026-11-20',\n  releaseType: 'physical',\n  posterUrl: null,\n}, {\n  id: 'episode-103',\n  source: 'sonarr',\n  type: 'tv',\n  title: 'TV Show 3',\n  subtitle: 'S01E02 · Episode 2',\n  date: '2026-10-29',\n  releaseType: 'air',\n  posterUrl: null,\n}]`, `tvItem`, `movieItem` could not be resolved statically."
+        },
+        "organisms-calendargrid--five-weeks": {
+          "id": "organisms-calendargrid--five-weeks",
+          "name": "Five Weeks",
+          "description": "September 2026 requires five calendar rows.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n\nconst items = [];\n</script>\n\n<template>\n  <MmCalendarGrid\n    :items=\"items\"\n    month=\"2026-09-01\"\n    selectedDate=\"2026-09-15\"\n    today=\"2026-09-10\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarGrid\n    :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "month",
+              "text": "\n    month=\"2026-09-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedDate",
+              "text": "\n    selectedDate=\"2026-09-15\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n    today=\"2026-09-10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "month",
+                "selectedDate",
+                "today",
+                "items"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        },
+        "organisms-calendargrid--four-weeks": {
+          "id": "organisms-calendargrid--four-weeks",
+          "name": "Four Weeks",
+          "description": "February 2027 fits into four calendar rows.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n\nconst items = [];\n</script>\n\n<template>\n  <MmCalendarGrid\n    :items=\"items\"\n    month=\"2027-02-01\"\n    selectedDate=\"2027-02-14\"\n    today=\"2027-02-05\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarGrid\n    :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "month",
+              "text": "\n    month=\"2027-02-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedDate",
+              "text": "\n    selectedDate=\"2027-02-14\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n    today=\"2027-02-05\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "month",
+                "selectedDate",
+                "today",
+                "items"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        },
+        "organisms-calendargrid--mixed-releases": {
+          "id": "organisms-calendargrid--mixed-releases",
+          "name": "Mixed Releases",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n</script>\n\n<template>\n  <MmCalendarGrid\n    month=\"2026-11-01\"\n    selectedDate=\"2026-11-05\"\n    today=\"2026-11-12\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n</script>\n\n<template>\n  <MmCalendarGrid",
+            {
+              "kind": "attr",
+              "arg": "month",
+              "text": "\n    month=\"2026-11-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedDate",
+              "text": "\n    selectedDate=\"2026-11-05\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n    today=\"2026-11-12\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "month",
+                "selectedDate",
+                "today"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem, movieItem]`, `tvItem`, `movieItem` could not be resolved statically."
+        },
+        "organisms-calendargrid--no-selection": {
+          "id": "organisms-calendargrid--no-selection",
+          "name": "No Selection",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n</script>\n\n<template>\n  <MmCalendarGrid month=\"2026-11-01\" :selectedDate=\"null\" today=\"2026-11-12\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n</script>\n\n<template>\n  <MmCalendarGrid",
+            {
+              "kind": "attr",
+              "arg": "month",
+              "text": " month=\"2026-11-01\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedDate",
+              "text": " :selectedDate=\"null\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": " today=\"2026-11-12\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "month",
+                "selectedDate",
+                "today"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem, movieItem, {\n  id: 'episode-102',\n  source: 'sonarr',\n  type: 'tv',\n  title: 'TV Show 2',\n  subtitle: 'S01E01 · Episode 1',\n  date: '2026-11-12',\n  releaseType: 'air',\n  posterUrl: null,\n}, {\n  id: 'movie-202',\n  source: 'radarr',\n  type: 'movie',\n  title: 'Movie 2',\n  subtitle: '2026',\n  date: '2026-11-20',\n  releaseType: 'physical',\n  posterUrl: null,\n}, {\n  id: 'episode-103',\n  source: 'sonarr',\n  type: 'tv',\n  title: 'TV Show 3',\n  subtitle: 'S01E02 · Episode 2',\n  date: '2026-10-29',\n  releaseType: 'air',\n  posterUrl: null,\n}]`, `tvItem`, `movieItem` could not be resolved statically."
+        },
+        "organisms-calendargrid--invalid-month": {
+          "id": "organisms-calendargrid--invalid-month",
+          "name": "Invalid Month",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n\nconst items = [];\n</script>\n\n<template>\n  <MmCalendarGrid\n    :items=\"items\"\n    month=\"invalid\"\n    :selectedDate=\"null\"\n    today=\"2026-11-12\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarGrid from './MmCalendarGrid.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarGrid\n    :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "month",
+              "text": "\n    month=\"invalid\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedDate",
+              "text": "\n    :selectedDate=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n    today=\"2026-11-12\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "month",
+                "selectedDate",
+                "today",
+                "items"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

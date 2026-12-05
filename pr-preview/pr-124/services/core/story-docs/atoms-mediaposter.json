@@ -1,0 +1,370 @@
+{
+  "components": {
+    "atoms-mediaposter": {
+      "id": "atoms-mediaposter",
+      "name": "MmMediaPoster",
+      "path": "./src/components/atoms/MmMediaPoster/MmMediaPoster.stories.ts",
+      "stories": {
+        "atoms-mediaposter--playground": {
+          "id": "atoms-mediaposter--playground",
+          "name": "Playground",
+          "description": "Interactive playground for all poster properties.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster\n    :image=\"null\"\n    size=\"default\"\n    title=\"Example Movie\"\n    type=\"movie\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    :image=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Example Movie\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"movie\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "type",
+                "image",
+                "size"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        },
+        "atoms-mediaposter--movie-placeholder": {
+          "id": "atoms-mediaposter--movie-placeholder",
+          "name": "Movie Placeholder",
+          "description": "Movie placeholder when no poster image is available.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster\n    :image=\"null\"\n    size=\"default\"\n    title=\"Example Movie\"\n    type=\"movie\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    :image=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Example Movie\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"movie\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "type",
+                "image",
+                "size"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        },
+        "atoms-mediaposter--tv-placeholder": {
+          "id": "atoms-mediaposter--tv-placeholder",
+          "name": "Tv Placeholder",
+          "description": "TV placeholder when no poster image is available.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster\n    :image=\"null\"\n    size=\"default\"\n    title=\"Example TV Show\"\n    type=\"tv\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    :image=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Example TV Show\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"tv\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "type",
+                "image",
+                "size"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        },
+        "atoms-mediaposter--movie-with-image": {
+          "id": "atoms-mediaposter--movie-with-image",
+          "name": "Movie With Image",
+          "description": "Movie poster with an image.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster size=\"default\" title=\"Example Movie\" type=\"movie\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Example Movie\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"movie\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "type",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `image: createPoster('Movie')`, `createPoster` could not be resolved statically."
+        },
+        "atoms-mediaposter--tv-with-image": {
+          "id": "atoms-mediaposter--tv-with-image",
+          "name": "Tv With Image",
+          "description": "TV poster with an image.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster size=\"default\" title=\"Example TV Show\" type=\"tv\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Example TV Show\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"tv\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "type",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `image: createPoster('TV')`, `createPoster` could not be resolved statically."
+        },
+        "atoms-mediaposter--small-movie": {
+          "id": "atoms-mediaposter--small-movie",
+          "name": "Small Movie",
+          "description": "Small movie placeholder.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster\n    :image=\"null\"\n    size=\"small\"\n    title=\"Example Movie\"\n    type=\"movie\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    :image=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"small\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Example Movie\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"movie\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "type",
+                "image",
+                "size"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        },
+        "atoms-mediaposter--small-tv": {
+          "id": "atoms-mediaposter--small-tv",
+          "name": "Small Tv",
+          "description": "Small TV placeholder.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster :image=\"null\" size=\"small\" title=\"Example TV Show\" type=\"tv\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": " :image=\"null\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"small\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Example TV Show\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"tv\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "type",
+                "image",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "atoms-mediaposter--small-with-image": {
+          "id": "atoms-mediaposter--small-with-image",
+          "name": "Small With Image",
+          "description": "Small poster with an image.",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster size=\"small\" title=\"Example Movie\" type=\"movie\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmMediaPoster from './MmMediaPoster.vue';\n</script>\n\n<template>\n  <MmMediaPoster",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"small\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Example Movie\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"movie\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "type",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `image: createPoster('Movie')`, `createPoster` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

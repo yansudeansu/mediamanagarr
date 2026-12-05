@@ -1,0 +1,534 @@
+{
+  "components": {
+    "molecules-calendarday": {
+      "id": "molecules-calendarday",
+      "name": "MmCalendarDay",
+      "path": "./src/components/molecules/MmCalendarDay/MmCalendarDay.stories.ts",
+      "stories": {
+        "molecules-calendarday--default": {
+          "id": "molecules-calendarday--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n\nconst items = [];\n</script>\n\n<template>\n  <MmCalendarDay\n    date=\"2026-11-05\"\n    :day=\"5\"\n    :isOutsideMonth=\"false\"\n    :isSelected=\"false\"\n    :isToday=\"false\"\n    :items=\"items\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarDay",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": "\n    date=\"2026-11-05\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "day",
+              "text": "\n    :day=\"5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isOutsideMonth",
+              "text": "\n    :isOutsideMonth=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSelected",
+              "text": "\n    :isSelected=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isToday",
+              "text": "\n    :isToday=\"false\"",
+              "space": "\n    "
+            },
+            "\n    :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "day",
+                "items",
+                "isToday",
+                "isSelected",
+                "isOutsideMonth"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSelect: fn()`, `onPreview: fn()` could not be resolved statically."
+        },
+        "molecules-calendarday--today": {
+          "id": "molecules-calendarday--today",
+          "name": "Today",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n\nconst items = [];\n</script>\n\n<template>\n  <MmCalendarDay\n    date=\"2026-11-05\"\n    :day=\"5\"\n    :isOutsideMonth=\"false\"\n    :isSelected=\"false\"\n    isToday\n    :items=\"items\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarDay",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": "\n    date=\"2026-11-05\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "day",
+              "text": "\n    :day=\"5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isOutsideMonth",
+              "text": "\n    :isOutsideMonth=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSelected",
+              "text": "\n    :isSelected=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isToday",
+              "text": "\n    isToday",
+              "space": "\n    "
+            },
+            "\n    :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "day",
+                "items",
+                "isToday",
+                "isSelected",
+                "isOutsideMonth"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSelect: fn()`, `onPreview: fn()` could not be resolved statically."
+        },
+        "molecules-calendarday--selected": {
+          "id": "molecules-calendarday--selected",
+          "name": "Selected",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n\nconst items = [];\n</script>\n\n<template>\n  <MmCalendarDay\n    date=\"2026-11-05\"\n    :day=\"5\"\n    :isOutsideMonth=\"false\"\n    isSelected\n    :isToday=\"false\"\n    :items=\"items\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarDay",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": "\n    date=\"2026-11-05\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "day",
+              "text": "\n    :day=\"5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isOutsideMonth",
+              "text": "\n    :isOutsideMonth=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSelected",
+              "text": "\n    isSelected",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isToday",
+              "text": "\n    :isToday=\"false\"",
+              "space": "\n    "
+            },
+            "\n    :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "day",
+                "items",
+                "isToday",
+                "isSelected",
+                "isOutsideMonth"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSelect: fn()`, `onPreview: fn()` could not be resolved statically."
+        },
+        "molecules-calendarday--tv-release": {
+          "id": "molecules-calendarday--tv-release",
+          "name": "Tv Release",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n</script>\n\n<template>\n  <MmCalendarDay\n    date=\"2026-11-05\"\n    :day=\"5\"\n    :isOutsideMonth=\"false\"\n    :isSelected=\"false\"\n    :isToday=\"false\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n</script>\n\n<template>\n  <MmCalendarDay",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": "\n    date=\"2026-11-05\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "day",
+              "text": "\n    :day=\"5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isOutsideMonth",
+              "text": "\n    :isOutsideMonth=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSelected",
+              "text": "\n    :isSelected=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isToday",
+              "text": "\n    :isToday=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "day",
+                "isToday",
+                "isSelected",
+                "isOutsideMonth"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem]`, `onSelect: fn()`, `onPreview: fn()`, `tvItem` could not be resolved statically."
+        },
+        "molecules-calendarday--movie-release": {
+          "id": "molecules-calendarday--movie-release",
+          "name": "Movie Release",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n</script>\n\n<template>\n  <MmCalendarDay\n    date=\"2026-11-05\"\n    :day=\"5\"\n    :isOutsideMonth=\"false\"\n    :isSelected=\"false\"\n    :isToday=\"false\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n</script>\n\n<template>\n  <MmCalendarDay",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": "\n    date=\"2026-11-05\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "day",
+              "text": "\n    :day=\"5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isOutsideMonth",
+              "text": "\n    :isOutsideMonth=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSelected",
+              "text": "\n    :isSelected=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isToday",
+              "text": "\n    :isToday=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "day",
+                "isToday",
+                "isSelected",
+                "isOutsideMonth"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [movieItem]`, `onSelect: fn()`, `onPreview: fn()`, `movieItem` could not be resolved statically."
+        },
+        "molecules-calendarday--mixed-releases": {
+          "id": "molecules-calendarday--mixed-releases",
+          "name": "Mixed Releases",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n</script>\n\n<template>\n  <MmCalendarDay\n    date=\"2026-11-05\"\n    :day=\"5\"\n    :isOutsideMonth=\"false\"\n    :isSelected=\"false\"\n    :isToday=\"false\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n</script>\n\n<template>\n  <MmCalendarDay",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": "\n    date=\"2026-11-05\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "day",
+              "text": "\n    :day=\"5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isOutsideMonth",
+              "text": "\n    :isOutsideMonth=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSelected",
+              "text": "\n    :isSelected=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isToday",
+              "text": "\n    :isToday=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "day",
+                "isToday",
+                "isSelected",
+                "isOutsideMonth"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem, movieItem]`, `onSelect: fn()`, `onPreview: fn()`, `tvItem`, `movieItem` could not be resolved statically."
+        },
+        "molecules-calendarday--selected-with-releases": {
+          "id": "molecules-calendarday--selected-with-releases",
+          "name": "Selected With Releases",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n</script>\n\n<template>\n  <MmCalendarDay\n    date=\"2026-11-05\"\n    :day=\"5\"\n    :isOutsideMonth=\"false\"\n    isSelected\n    :isToday=\"false\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n</script>\n\n<template>\n  <MmCalendarDay",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": "\n    date=\"2026-11-05\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "day",
+              "text": "\n    :day=\"5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isOutsideMonth",
+              "text": "\n    :isOutsideMonth=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSelected",
+              "text": "\n    isSelected",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isToday",
+              "text": "\n    :isToday=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "day",
+                "isToday",
+                "isSelected",
+                "isOutsideMonth"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem, movieItem]`, `onSelect: fn()`, `onPreview: fn()`, `tvItem`, `movieItem` could not be resolved statically."
+        },
+        "molecules-calendarday--outside-month": {
+          "id": "molecules-calendarday--outside-month",
+          "name": "Outside Month",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n\nconst items = [];\n</script>\n\n<template>\n  <MmCalendarDay\n    date=\"2026-10-30\"\n    :day=\"30\"\n    isOutsideMonth\n    :isSelected=\"false\"\n    :isToday=\"false\"\n    :items=\"items\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarDay",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": "\n    date=\"2026-10-30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "day",
+              "text": "\n    :day=\"30\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isOutsideMonth",
+              "text": "\n    isOutsideMonth",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSelected",
+              "text": "\n    :isSelected=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isToday",
+              "text": "\n    :isToday=\"false\"",
+              "space": "\n    "
+            },
+            "\n    :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "day",
+                "items",
+                "isToday",
+                "isSelected",
+                "isOutsideMonth"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onSelect: fn()`, `onPreview: fn()` could not be resolved statically."
+        },
+        "molecules-calendarday--today-with-releases": {
+          "id": "molecules-calendarday--today-with-releases",
+          "name": "Today With Releases",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n</script>\n\n<template>\n  <MmCalendarDay\n    date=\"2026-11-05\"\n    :day=\"5\"\n    :isOutsideMonth=\"false\"\n    :isSelected=\"false\"\n    isToday\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarDay from './MmCalendarDay.vue';\n</script>\n\n<template>\n  <MmCalendarDay",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": "\n    date=\"2026-11-05\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "day",
+              "text": "\n    :day=\"5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isOutsideMonth",
+              "text": "\n    :isOutsideMonth=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSelected",
+              "text": "\n    :isSelected=\"false\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isToday",
+              "text": "\n    isToday",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "day",
+                "isToday",
+                "isSelected",
+                "isOutsideMonth"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem]`, `onSelect: fn()`, `onPreview: fn()`, `tvItem` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

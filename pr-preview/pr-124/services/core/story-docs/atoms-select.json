@@ -1,0 +1,66 @@
+{
+  "components": {
+    "atoms-select": {
+      "id": "atoms-select",
+      "name": "MmSelect",
+      "path": "./src/components/atoms/MmSelect/MmSelect.stories.ts",
+      "stories": {
+        "atoms-select--playground": {
+          "id": "atoms-select--playground",
+          "name": "Playground",
+          "description": "Interactive playground for select properties.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-select--default": {
+          "id": "atoms-select--default",
+          "name": "Default",
+          "description": "Default select without a selected value.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-select--selected": {
+          "id": "atoms-select--selected",
+          "name": "Selected",
+          "description": "Select with an existing value.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-select--required": {
+          "id": "atoms-select--required",
+          "name": "Required",
+          "description": "Required selection with a visual indicator.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-select--disabled-option": {
+          "id": "atoms-select--disabled-option",
+          "name": "Disabled Option",
+          "description": "Select containing an unavailable option.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-select--loading": {
+          "id": "atoms-select--loading",
+          "name": "Loading",
+          "description": "Select while options are loading.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-select--disabled": {
+          "id": "atoms-select--disabled",
+          "name": "Disabled",
+          "description": "Disabled select with an existing value.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-select--with-error": {
+          "id": "atoms-select--with-error",
+          "name": "With Error",
+          "description": "Select displaying a validation error.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "atoms-select--with-hint": {
+          "id": "atoms-select--with-hint",
+          "name": "With Hint",
+          "description": "Select with additional guidance.",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

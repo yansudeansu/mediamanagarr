@@ -1,0 +1,245 @@
+{
+  "components": {
+    "atoms-header": {
+      "id": "atoms-header",
+      "name": "MmHeader",
+      "path": "./src/components/atoms/MmHeader/MmHeader.stories.ts",
+      "stories": {
+        "atoms-header--playground": {
+          "id": "atoms-header--playground",
+          "name": "Playground",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmHeader from './MmHeader.vue';\n</script>\n\n<template>\n  <MmHeader :logo=\"null\" title=\"Example App\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmHeader from './MmHeader.vue';\n</script>\n\n<template>\n  <MmHeader",
+            {
+              "kind": "attr",
+              "arg": "logo",
+              "text": " :logo=\"null\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Example App\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "logo",
+                "actions"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "actions"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "MmHeader",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ]
+        },
+        "atoms-header--default": {
+          "id": "atoms-header--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmHeader from './MmHeader.vue';\n</script>\n\n<template>\n  <MmHeader :logo=\"null\" title=\"Dashboard\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmHeader from './MmHeader.vue';\n</script>\n\n<template>\n  <MmHeader",
+            {
+              "kind": "attr",
+              "arg": "logo",
+              "text": " :logo=\"null\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Dashboard\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "logo",
+                "actions"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "actions"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "MmHeader",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ]
+        },
+        "atoms-header--with-logo": {
+          "id": "atoms-header--with-logo",
+          "name": "With Logo",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmHeader from './MmHeader.vue';\n\nconst logo = 'data:image/svg+xml;charset=utf-8,' +\nencodeURIComponent(\n  '<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"28\" height=\"28\" viewBox=\"0 0 28 28\"><rect width=\"28\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><circle cx=\"14\" cy=\"14\" r=\"7\" fill=\"#ffffff\"/></svg>',\n);\n</script>\n\n<template>\n  <MmHeader :logo=\"logo\" title=\"Example App\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmHeader from './MmHeader.vue';\n\nconst logo = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "logo",
+              "text": "'data:image/svg+xml;charset=utf-8,' +\nencodeURIComponent(\n  '<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"28\" height=\"28\" viewBox=\"0 0 28 28\"><rect width=\"28\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><circle cx=\"14\" cy=\"14\" r=\"7\" fill=\"#ffffff\"/></svg>',\n)"
+            },
+            ";\n</script>\n\n<template>\n  <MmHeader :logo=\"logo\"",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Example App\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "logo",
+                "actions"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "actions"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "MmHeader",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ]
+        },
+        "atoms-header--with-actions": {
+          "id": "atoms-header--with-actions",
+          "name": "With Actions",
+          "warning": "No static snippet: `setup` references `onAction`, which the snippet cannot declare."
+        },
+        "atoms-header--multiple-actions": {
+          "id": "atoms-header--multiple-actions",
+          "name": "Multiple Actions",
+          "warning": "No static snippet: `setup` references `onAction`, which the snippet cannot declare."
+        },
+        "atoms-header--long-title": {
+          "id": "atoms-header--long-title",
+          "name": "Long Title",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmHeader from './MmHeader.vue';\n\nconst logo = 'data:image/svg+xml;charset=utf-8,' +\nencodeURIComponent(\n  '<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"28\" height=\"28\" viewBox=\"0 0 28 28\"><rect width=\"28\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><circle cx=\"14\" cy=\"14\" r=\"7\" fill=\"#ffffff\"/></svg>',\n);\n</script>\n\n<template>\n  <MmHeader\n    :logo=\"logo\"\n    title=\"A Very Long Application Title That Needs to Wrap Within a Narrow Header\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmHeader from './MmHeader.vue';\n\nconst logo = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "logo",
+              "text": "'data:image/svg+xml;charset=utf-8,' +\nencodeURIComponent(\n  '<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"28\" height=\"28\" viewBox=\"0 0 28 28\"><rect width=\"28\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><circle cx=\"14\" cy=\"14\" r=\"7\" fill=\"#ffffff\"/></svg>',\n)"
+            },
+            ";\n</script>\n\n<template>\n  <MmHeader\n    :logo=\"logo\"",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"A Very Long Application Title That Needs to Wrap Within a Narrow Header\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "logo",
+                "actions"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ",
+            {
+              "kind": "slots",
+              "slots": [
+                "actions"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "MmHeader",
+              "closing": "/>",
+              "text": "/>"
+            },
+            "\n</template>"
+          ]
+        },
+        "atoms-header--without-logo": {
+          "id": "atoms-header--without-logo",
+          "name": "Without Logo",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmHeader from './MmHeader.vue';\n</script>\n\n<template>\n  <MmHeader :logo=\"null\" title=\"Preferences\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmHeader from './MmHeader.vue';\n</script>\n\n<template>\n  <MmHeader",
+            {
+              "kind": "attr",
+              "arg": "logo",
+              "text": " :logo=\"null\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Preferences\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "logo",
+                "actions"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "actions"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "MmHeader",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

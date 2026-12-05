@@ -1,0 +1,236 @@
+{
+  "components": {
+    "molecules-calendarevent": {
+      "id": "molecules-calendarevent",
+      "name": "MmCalendarEvent",
+      "path": "./src/components/molecules/MmCalendarEvent/MmCalendarEvent.stories.ts",
+      "stories": {
+        "molecules-calendarevent--tv-episode": {
+          "id": "molecules-calendarevent--tv-episode",
+          "name": "Tv Episode",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarEvent from './MmCalendarEvent.vue';\n\nconst item = {\n  id: 'episode-101',\n  source: 'sonarr',\n  type: 'tv',\n  title: 'Example Series',\n  subtitle: 'S02E03 · Episode 3',\n  date: '2026-11-05T20:00:00Z',\n  releaseType: 'air',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmCalendarEvent :image=\"null\" :item=\"item\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarEvent from './MmCalendarEvent.vue';\n\nconst item = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "item",
+              "text": "{\n  id: 'episode-101',\n  source: 'sonarr',\n  type: 'tv',\n  title: 'Example Series',\n  subtitle: 'S02E03 · Episode 3',\n  date: '2026-11-05T20:00:00Z',\n  releaseType: 'air',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarEvent",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": " :image=\"null\"",
+              "space": " "
+            },
+            " :item=\"item\"",
+            {
+              "kind": "props",
+              "except": [
+                "item",
+                "image"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-calendarevent--digital-movie": {
+          "id": "molecules-calendarevent--digital-movie",
+          "name": "Digital Movie",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarEvent from './MmCalendarEvent.vue';\n\nconst item = {\n  id: 'movie-201',\n  source: 'radarr',\n  type: 'movie',\n  title: 'Example Movie',\n  subtitle: '2026',\n  date: '2026-11-05',\n  releaseType: 'digital',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmCalendarEvent :image=\"null\" :item=\"item\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarEvent from './MmCalendarEvent.vue';\n\nconst item = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "item",
+              "text": "{\n  id: 'movie-201',\n  source: 'radarr',\n  type: 'movie',\n  title: 'Example Movie',\n  subtitle: '2026',\n  date: '2026-11-05',\n  releaseType: 'digital',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarEvent",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": " :image=\"null\"",
+              "space": " "
+            },
+            " :item=\"item\"",
+            {
+              "kind": "props",
+              "except": [
+                "item",
+                "image"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-calendarevent--physical-movie": {
+          "id": "molecules-calendarevent--physical-movie",
+          "name": "Physical Movie",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarEvent from './MmCalendarEvent.vue';\n\nconst item = {\n  id: 'movie-202',\n  source: 'radarr',\n  type: 'movie',\n  title: 'Example Movie 2',\n  subtitle: '2026',\n  date: '2026-11-05',\n  releaseType: 'physical',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmCalendarEvent :image=\"null\" :item=\"item\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarEvent from './MmCalendarEvent.vue';\n\nconst item = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "item",
+              "text": "{\n  id: 'movie-202',\n  source: 'radarr',\n  type: 'movie',\n  title: 'Example Movie 2',\n  subtitle: '2026',\n  date: '2026-11-05',\n  releaseType: 'physical',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarEvent",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": " :image=\"null\"",
+              "space": " "
+            },
+            " :item=\"item\"",
+            {
+              "kind": "props",
+              "except": [
+                "item",
+                "image"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-calendarevent--tv-with-poster": {
+          "id": "molecules-calendarevent--tv-with-poster",
+          "name": "Tv With Poster",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarEvent from './MmCalendarEvent.vue';\n\nconst item = {\n  id: 'episode-101',\n  source: 'sonarr',\n  type: 'tv',\n  title: 'Example Series',\n  subtitle: 'S02E03 · Episode 3',\n  date: '2026-11-05T20:00:00Z',\n  releaseType: 'air',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmCalendarEvent :item=\"item\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarEvent from './MmCalendarEvent.vue';\n\nconst item = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "item",
+              "text": "{\n  id: 'episode-101',\n  source: 'sonarr',\n  type: 'tv',\n  title: 'Example Series',\n  subtitle: 'S02E03 · Episode 3',\n  date: '2026-11-05T20:00:00Z',\n  releaseType: 'air',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarEvent :item=\"item\"",
+            {
+              "kind": "props",
+              "except": [
+                "item"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `image: createPoster('SERIES')`, `createPoster` could not be resolved statically."
+        },
+        "molecules-calendarevent--movie-with-poster": {
+          "id": "molecules-calendarevent--movie-with-poster",
+          "name": "Movie With Poster",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarEvent from './MmCalendarEvent.vue';\n\nconst item = {\n  id: 'movie-201',\n  source: 'radarr',\n  type: 'movie',\n  title: 'Example Movie',\n  subtitle: '2026',\n  date: '2026-11-05',\n  releaseType: 'digital',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmCalendarEvent :item=\"item\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarEvent from './MmCalendarEvent.vue';\n\nconst item = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "item",
+              "text": "{\n  id: 'movie-201',\n  source: 'radarr',\n  type: 'movie',\n  title: 'Example Movie',\n  subtitle: '2026',\n  date: '2026-11-05',\n  releaseType: 'digital',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarEvent :item=\"item\"",
+            {
+              "kind": "props",
+              "except": [
+                "item"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `image: createPoster('MOVIE')`, `createPoster` could not be resolved statically."
+        },
+        "molecules-calendarevent--long-title": {
+          "id": "molecules-calendarevent--long-title",
+          "name": "Long Title",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarEvent from './MmCalendarEvent.vue';\n\nconst item = {\n  id: 'episode-101',\n  source: 'sonarr',\n  type: 'tv',\n  title: 'Example Series — Extended Edition With an Extremely Long Title for Layout Testing',\n  subtitle: 'S12E24 · Episode 24 With an Extremely Long Subtitle for Layout Testing',\n  date: '2026-11-05T20:00:00Z',\n  releaseType: 'air',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmCalendarEvent :image=\"null\" :item=\"item\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarEvent from './MmCalendarEvent.vue';\n\nconst item = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "item",
+              "text": "{\n  id: 'episode-101',\n  source: 'sonarr',\n  type: 'tv',\n  title: 'Example Series — Extended Edition With an Extremely Long Title for Layout Testing',\n  subtitle: 'S12E24 · Episode 24 With an Extremely Long Subtitle for Layout Testing',\n  date: '2026-11-05T20:00:00Z',\n  releaseType: 'air',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarEvent",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": " :image=\"null\"",
+              "space": " "
+            },
+            " :item=\"item\"",
+            {
+              "kind": "props",
+              "except": [
+                "item",
+                "image"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-calendarevent--missing-date": {
+          "id": "molecules-calendarevent--missing-date",
+          "name": "Missing Date",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarEvent from './MmCalendarEvent.vue';\n\nconst item = {\n  id: 'movie-201',\n  source: 'radarr',\n  type: 'movie',\n  title: 'Example Movie',\n  subtitle: '2026',\n  date: 'invalid-date',\n  releaseType: 'digital',\n  posterUrl: null,\n};\n</script>\n\n<template>\n  <MmCalendarEvent :image=\"null\" :item=\"item\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarEvent from './MmCalendarEvent.vue';\n\nconst item = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "item",
+              "text": "{\n  id: 'movie-201',\n  source: 'radarr',\n  type: 'movie',\n  title: 'Example Movie',\n  subtitle: '2026',\n  date: 'invalid-date',\n  releaseType: 'digital',\n  posterUrl: null,\n}"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarEvent",
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": " :image=\"null\"",
+              "space": " "
+            },
+            " :item=\"item\"",
+            {
+              "kind": "props",
+              "except": [
+                "item",
+                "image"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

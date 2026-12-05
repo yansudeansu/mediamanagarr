@@ -1,0 +1,176 @@
+{
+  "components": {
+    "molecules-calendartooltip": {
+      "id": "molecules-calendartooltip",
+      "name": "MmCalendarTooltip",
+      "path": "./src/components/molecules/MmCalendarTooltip/MmCalendarTooltip.stories.ts",
+      "stories": {
+        "molecules-calendartooltip--default": {
+          "id": "molecules-calendartooltip--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarTooltip from './MmCalendarTooltip.vue';\n</script>\n\n<template>\n  <MmCalendarTooltip date=\"2026-11-05\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarTooltip from './MmCalendarTooltip.vue';\n</script>\n\n<template>\n  <MmCalendarTooltip",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": " date=\"2026-11-05\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem, movieItem]`, `tvItem`, `movieItem` could not be resolved statically."
+        },
+        "molecules-calendartooltip--empty": {
+          "id": "molecules-calendartooltip--empty",
+          "name": "Empty",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarTooltip from './MmCalendarTooltip.vue';\n\nconst items = [];\n</script>\n\n<template>\n  <MmCalendarTooltip date=\"2026-11-05\" :items=\"items\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarTooltip from './MmCalendarTooltip.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <MmCalendarTooltip",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": " date=\"2026-11-05\"",
+              "space": " "
+            },
+            " :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "date",
+                "items"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-calendartooltip--tv-only": {
+          "id": "molecules-calendartooltip--tv-only",
+          "name": "Tv Only",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarTooltip from './MmCalendarTooltip.vue';\n</script>\n\n<template>\n  <MmCalendarTooltip date=\"2026-11-05\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarTooltip from './MmCalendarTooltip.vue';\n</script>\n\n<template>\n  <MmCalendarTooltip",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": " date=\"2026-11-05\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem]`, `tvItem` could not be resolved statically."
+        },
+        "molecules-calendartooltip--movie-only": {
+          "id": "molecules-calendartooltip--movie-only",
+          "name": "Movie Only",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarTooltip from './MmCalendarTooltip.vue';\n</script>\n\n<template>\n  <MmCalendarTooltip date=\"2026-11-05\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarTooltip from './MmCalendarTooltip.vue';\n</script>\n\n<template>\n  <MmCalendarTooltip",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": " date=\"2026-11-05\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [movieItem]`, `movieItem` could not be resolved statically."
+        },
+        "molecules-calendartooltip--many-releases": {
+          "id": "molecules-calendartooltip--many-releases",
+          "name": "Many Releases",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarTooltip from './MmCalendarTooltip.vue';\n</script>\n\n<template>\n  <MmCalendarTooltip date=\"2026-11-05\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarTooltip from './MmCalendarTooltip.vue';\n</script>\n\n<template>\n  <MmCalendarTooltip",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": " date=\"2026-11-05\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: Array.from({ length: 7 }, (_, index) => ({\n  ...tvItem,\n  id: `sonarr-${index + 101}`,\n  title: `TV Show ${index + 1}`,\n}))`, `tvItem` could not be resolved statically."
+        },
+        "molecules-calendartooltip--invalid-date": {
+          "id": "molecules-calendartooltip--invalid-date",
+          "name": "Invalid Date",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmCalendarTooltip from './MmCalendarTooltip.vue';\n</script>\n\n<template>\n  <MmCalendarTooltip date=\"invalid\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmCalendarTooltip from './MmCalendarTooltip.vue';\n</script>\n\n<template>\n  <MmCalendarTooltip",
+            {
+              "kind": "attr",
+              "arg": "date",
+              "text": " date=\"invalid\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "date"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: [tvItem, movieItem]`, `tvItem`, `movieItem` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

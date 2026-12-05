@@ -1,0 +1,251 @@
+{
+  "components": {
+    "molecules-transferstats": {
+      "id": "molecules-transferstats",
+      "name": "MmTransferStats",
+      "path": "./src/components/molecules/MmTransferStats/MmTransferStats.stories.ts",
+      "stories": {
+        "molecules-transferstats--default": {
+          "id": "molecules-transferstats--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTransferStats from './MmTransferStats.vue';\n\nconst downloadSpeed = 12.5 * 1024 * 1024;\n\nconst uploadSpeed = 2.3 * 1024 * 1024;\n</script>\n\n<template>\n  <MmTransferStats :downloadSpeed=\"downloadSpeed\" :uploadSpeed=\"uploadSpeed\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTransferStats from './MmTransferStats.vue';\n\nconst downloadSpeed = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "downloadSpeed",
+              "text": "12.5 * 1024 * 1024"
+            },
+            ";\n\nconst uploadSpeed = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "uploadSpeed",
+              "text": "2.3 * 1024 * 1024"
+            },
+            ";\n</script>\n\n<template>\n  <MmTransferStats :downloadSpeed=\"downloadSpeed\" :uploadSpeed=\"uploadSpeed\"",
+            {
+              "kind": "props",
+              "except": [
+                "downloadSpeed",
+                "uploadSpeed"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-transferstats--idle": {
+          "id": "molecules-transferstats--idle",
+          "name": "Idle",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTransferStats from './MmTransferStats.vue';\n</script>\n\n<template>\n  <MmTransferStats :downloadSpeed=\"0\" :uploadSpeed=\"0\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTransferStats from './MmTransferStats.vue';\n</script>\n\n<template>\n  <MmTransferStats",
+            {
+              "kind": "attr",
+              "arg": "downloadSpeed",
+              "text": " :downloadSpeed=\"0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "uploadSpeed",
+              "text": " :uploadSpeed=\"0\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "downloadSpeed",
+                "uploadSpeed"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-transferstats--downloading": {
+          "id": "molecules-transferstats--downloading",
+          "name": "Downloading",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTransferStats from './MmTransferStats.vue';\n\nconst downloadSpeed = 25 * 1024 * 1024;\n\nconst uploadSpeed = 512 * 1024;\n</script>\n\n<template>\n  <MmTransferStats :downloadSpeed=\"downloadSpeed\" :uploadSpeed=\"uploadSpeed\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTransferStats from './MmTransferStats.vue';\n\nconst downloadSpeed = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "downloadSpeed",
+              "text": "25 * 1024 * 1024"
+            },
+            ";\n\nconst uploadSpeed = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "uploadSpeed",
+              "text": "512 * 1024"
+            },
+            ";\n</script>\n\n<template>\n  <MmTransferStats :downloadSpeed=\"downloadSpeed\" :uploadSpeed=\"uploadSpeed\"",
+            {
+              "kind": "props",
+              "except": [
+                "downloadSpeed",
+                "uploadSpeed"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-transferstats--seeding": {
+          "id": "molecules-transferstats--seeding",
+          "name": "Seeding",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTransferStats from './MmTransferStats.vue';\n\nconst uploadSpeed = 8 * 1024 * 1024;\n</script>\n\n<template>\n  <MmTransferStats :downloadSpeed=\"0\" :uploadSpeed=\"uploadSpeed\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTransferStats from './MmTransferStats.vue';\n\nconst uploadSpeed = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "uploadSpeed",
+              "text": "8 * 1024 * 1024"
+            },
+            ";\n</script>\n\n<template>\n  <MmTransferStats",
+            {
+              "kind": "attr",
+              "arg": "downloadSpeed",
+              "text": " :downloadSpeed=\"0\"",
+              "space": " "
+            },
+            " :uploadSpeed=\"uploadSpeed\"",
+            {
+              "kind": "props",
+              "except": [
+                "downloadSpeed",
+                "uploadSpeed"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-transferstats--high-speed": {
+          "id": "molecules-transferstats--high-speed",
+          "name": "High Speed",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTransferStats from './MmTransferStats.vue';\n\nconst downloadSpeed = 1.5 * 1024 ** 3;\n\nconst uploadSpeed = 125 * 1024 ** 2;\n</script>\n\n<template>\n  <MmTransferStats :downloadSpeed=\"downloadSpeed\" :uploadSpeed=\"uploadSpeed\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTransferStats from './MmTransferStats.vue';\n\nconst downloadSpeed = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "downloadSpeed",
+              "text": "1.5 * 1024 ** 3"
+            },
+            ";\n\nconst uploadSpeed = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "uploadSpeed",
+              "text": "125 * 1024 ** 2"
+            },
+            ";\n</script>\n\n<template>\n  <MmTransferStats :downloadSpeed=\"downloadSpeed\" :uploadSpeed=\"uploadSpeed\"",
+            {
+              "kind": "props",
+              "except": [
+                "downloadSpeed",
+                "uploadSpeed"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-transferstats--low-speed": {
+          "id": "molecules-transferstats--low-speed",
+          "name": "Low Speed",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTransferStats from './MmTransferStats.vue';\n</script>\n\n<template>\n  <MmTransferStats :downloadSpeed=\"512\" :uploadSpeed=\"128\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTransferStats from './MmTransferStats.vue';\n</script>\n\n<template>\n  <MmTransferStats",
+            {
+              "kind": "attr",
+              "arg": "downloadSpeed",
+              "text": " :downloadSpeed=\"512\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "uploadSpeed",
+              "text": " :uploadSpeed=\"128\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "downloadSpeed",
+                "uploadSpeed"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-transferstats--invalid-speeds": {
+          "id": "molecules-transferstats--invalid-speeds",
+          "name": "Invalid Speeds",
+          "snippet": "<script lang=\"ts\" setup>\nimport MmTransferStats from './MmTransferStats.vue';\n\nconst uploadSpeed = Number.NaN;\n</script>\n\n<template>\n  <MmTransferStats :downloadSpeed=\"-1024\" :uploadSpeed=\"uploadSpeed\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport MmTransferStats from './MmTransferStats.vue';\n\nconst uploadSpeed = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "uploadSpeed",
+              "text": "Number.NaN"
+            },
+            ";\n</script>\n\n<template>\n  <MmTransferStats",
+            {
+              "kind": "attr",
+              "arg": "downloadSpeed",
+              "text": " :downloadSpeed=\"-1024\"",
+              "space": " "
+            },
+            " :uploadSpeed=\"uploadSpeed\"",
+            {
+              "kind": "props",
+              "except": [
+                "downloadSpeed",
+                "uploadSpeed"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "molecules-transferstats--reactive-updates": {
+          "id": "molecules-transferstats--reactive-updates",
+          "name": "Reactive Updates",
+          "warning": "No static snippet: the `setup` function could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

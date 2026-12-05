@@ -1,0 +1,52 @@
+{
+  "components": {
+    "molecules-tabs": {
+      "id": "molecules-tabs",
+      "name": "MmTabs",
+      "path": "./src/components/molecules/MmTabs/MmTabs.stories.ts",
+      "stories": {
+        "molecules-tabs--default": {
+          "id": "molecules-tabs--default",
+          "name": "Default",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-tabs--navigation": {
+          "id": "molecules-tabs--navigation",
+          "name": "Navigation",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-tabs--disabled-tabs": {
+          "id": "molecules-tabs--disabled-tabs",
+          "name": "Disabled Tabs",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-tabs--narrow-navigation": {
+          "id": "molecules-tabs--narrow-navigation",
+          "name": "Narrow Navigation",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-tabs--overflowing-navigation": {
+          "id": "molecules-tabs--overflowing-navigation",
+          "name": "Overflowing Navigation",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-tabs--active-item-at-end": {
+          "id": "molecules-tabs--active-item-at-end",
+          "name": "Active Item At End",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-tabs--invalid-selection": {
+          "id": "molecules-tabs--invalid-selection",
+          "name": "Invalid Selection",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "molecules-tabs--all-disabled": {
+          "id": "molecules-tabs--all-disabled",
+          "name": "All Disabled",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

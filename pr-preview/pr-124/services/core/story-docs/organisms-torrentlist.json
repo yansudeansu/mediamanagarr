@@ -1,0 +1,411 @@
+{
+  "components": {
+    "organisms-torrentlist": {
+      "id": "organisms-torrentlist",
+      "name": "MmTorrentList",
+      "path": "./src/components/organisms/MmTorrentList/MmTorrentList.stories.ts",
+      "stories": {
+        "organisms-torrentlist--default": {
+          "id": "organisms-torrentlist--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(1);\n</script>\n\n<template>\n  <MmTorrentList\n    :disabled=\"false\"\n    v-model:page=\"page\"\n    :pageSize=\"10\"\n    :pendingAction=\"null\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "page",
+              "text": "1"
+            },
+            ");\n</script>\n\n<template>\n  <MmTorrentList",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    :disabled=\"false\"",
+              "space": "\n    "
+            },
+            "\n    v-model:page=\"page\"",
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": "\n    :pageSize=\"10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": "\n    :pendingAction=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "page",
+                "pageSize",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `torrents: createTorrents(5)`, `onPrimaryAction: fn()`, `onRemove: fn()`, `onUpdate:page: fn()`, `createTorrents` could not be resolved statically."
+        },
+        "organisms-torrentlist--empty": {
+          "id": "organisms-torrentlist--empty",
+          "name": "Empty",
+          "snippet": "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(1);\n\nconst torrents = [];\n</script>\n\n<template>\n  <MmTorrentList\n    :disabled=\"false\"\n    v-model:page=\"page\"\n    :pageSize=\"10\"\n    :pendingAction=\"null\"\n    :torrents=\"torrents\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "page",
+              "text": "1"
+            },
+            ");\n\nconst torrents = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "torrents",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <MmTorrentList",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    :disabled=\"false\"",
+              "space": "\n    "
+            },
+            "\n    v-model:page=\"page\"",
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": "\n    :pageSize=\"10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": "\n    :pendingAction=\"null\"",
+              "space": "\n    "
+            },
+            "\n    :torrents=\"torrents\"",
+            {
+              "kind": "props",
+              "except": [
+                "torrents",
+                "page",
+                "pageSize",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `onPrimaryAction: fn()`, `onRemove: fn()`, `onUpdate:page: fn()` could not be resolved statically."
+        },
+        "organisms-torrentlist--single-torrent": {
+          "id": "organisms-torrentlist--single-torrent",
+          "name": "Single Torrent",
+          "snippet": "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(1);\n</script>\n\n<template>\n  <MmTorrentList\n    :disabled=\"false\"\n    v-model:page=\"page\"\n    :pageSize=\"10\"\n    :pendingAction=\"null\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "page",
+              "text": "1"
+            },
+            ");\n</script>\n\n<template>\n  <MmTorrentList",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    :disabled=\"false\"",
+              "space": "\n    "
+            },
+            "\n    v-model:page=\"page\"",
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": "\n    :pageSize=\"10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": "\n    :pendingAction=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "page",
+                "pageSize",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `torrents: createTorrents(1)`, `onPrimaryAction: fn()`, `onRemove: fn()`, `onUpdate:page: fn()`, `createTorrents` could not be resolved statically."
+        },
+        "organisms-torrentlist--full-page": {
+          "id": "organisms-torrentlist--full-page",
+          "name": "Full Page",
+          "snippet": "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(1);\n</script>\n\n<template>\n  <MmTorrentList\n    :disabled=\"false\"\n    v-model:page=\"page\"\n    :pageSize=\"10\"\n    :pendingAction=\"null\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "page",
+              "text": "1"
+            },
+            ");\n</script>\n\n<template>\n  <MmTorrentList",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    :disabled=\"false\"",
+              "space": "\n    "
+            },
+            "\n    v-model:page=\"page\"",
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": "\n    :pageSize=\"10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": "\n    :pendingAction=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "page",
+                "pageSize",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `torrents: createTorrents(10)`, `onPrimaryAction: fn()`, `onRemove: fn()`, `onUpdate:page: fn()`, `createTorrents` could not be resolved statically."
+        },
+        "organisms-torrentlist--multiple-pages": {
+          "id": "organisms-torrentlist--multiple-pages",
+          "name": "Multiple Pages",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        },
+        "organisms-torrentlist--second-page": {
+          "id": "organisms-torrentlist--second-page",
+          "name": "Second Page",
+          "snippet": "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(2);\n</script>\n\n<template>\n  <MmTorrentList\n    :disabled=\"false\"\n    v-model:page=\"page\"\n    :pageSize=\"10\"\n    :pendingAction=\"null\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "page",
+              "text": "2"
+            },
+            ");\n</script>\n\n<template>\n  <MmTorrentList",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    :disabled=\"false\"",
+              "space": "\n    "
+            },
+            "\n    v-model:page=\"page\"",
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": "\n    :pageSize=\"10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": "\n    :pendingAction=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "page",
+                "pageSize",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `torrents: createTorrents(15)`, `onPrimaryAction: fn()`, `onRemove: fn()`, `onUpdate:page: fn()`, `createTorrents` could not be resolved statically."
+        },
+        "organisms-torrentlist--pending-action": {
+          "id": "organisms-torrentlist--pending-action",
+          "name": "Pending Action",
+          "snippet": "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(1);\n</script>\n\n<template>\n  <MmTorrentList :disabled=\"false\" v-model:page=\"page\" :pageSize=\"10\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "page",
+              "text": "1"
+            },
+            ");\n</script>\n\n<template>\n  <MmTorrentList",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " :disabled=\"false\"",
+              "space": " "
+            },
+            " v-model:page=\"page\"",
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": " :pageSize=\"10\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "page",
+                "pageSize",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `torrents: createTorrents(3)`, `pendingAction: {\n  id: createTorrent(1).id,\n  action: 'primary',\n}`, `onPrimaryAction: fn()`, `onRemove: fn()`, `onUpdate:page: fn()`, `createTorrents`, `createTorrent` could not be resolved statically."
+        },
+        "organisms-torrentlist--disabled": {
+          "id": "organisms-torrentlist--disabled",
+          "name": "Disabled",
+          "snippet": "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(1);\n</script>\n\n<template>\n  <MmTorrentList\n    disabled\n    v-model:page=\"page\"\n    :pageSize=\"10\"\n    :pendingAction=\"null\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "page",
+              "text": "1"
+            },
+            ");\n</script>\n\n<template>\n  <MmTorrentList",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            "\n    v-model:page=\"page\"",
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": "\n    :pageSize=\"10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": "\n    :pendingAction=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "page",
+                "pageSize",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `torrents: createTorrents(3)`, `onPrimaryAction: fn()`, `onRemove: fn()`, `onUpdate:page: fn()`, `createTorrents` could not be resolved statically."
+        },
+        "organisms-torrentlist--custom-page-size": {
+          "id": "organisms-torrentlist--custom-page-size",
+          "name": "Custom Page Size",
+          "snippet": "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(1);\n</script>\n\n<template>\n  <MmTorrentList\n    :disabled=\"false\"\n    v-model:page=\"page\"\n    :pageSize=\"3\"\n    :pendingAction=\"null\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MmTorrentList from './MmTorrentList.vue';\n\nconst page = ref(",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "page",
+              "text": "1"
+            },
+            ");\n</script>\n\n<template>\n  <MmTorrentList",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    :disabled=\"false\"",
+              "space": "\n    "
+            },
+            "\n    v-model:page=\"page\"",
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": "\n    :pageSize=\"3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pendingAction",
+              "text": "\n    :pendingAction=\"null\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "page",
+                "pageSize",
+                "pendingAction",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `torrents: createTorrents(8)`, `onPrimaryAction: fn()`, `onRemove: fn()`, `onUpdate:page: fn()`, `createTorrents` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
