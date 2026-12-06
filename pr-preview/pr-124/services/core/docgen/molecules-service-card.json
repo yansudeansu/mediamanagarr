@@ -31,10 +31,10 @@
               "kind": "enum",
               "type": "ServiceState",
               "schema": [
-                "\"not-configured\"",
-                "\"configured\"",
                 "\"connected\"",
-                "\"failed\""
+                "\"failed\"",
+                "\"configured\"",
+                "\"not-configured\""
               ]
             },
             "declarations": []
@@ -354,10 +354,10 @@
           "type": {
             "name": "enum",
             "value": [
-              "not-configured",
-              "configured",
               "connected",
-              "failed"
+              "failed",
+              "configured",
+              "not-configured"
             ],
             "required": true
           },
