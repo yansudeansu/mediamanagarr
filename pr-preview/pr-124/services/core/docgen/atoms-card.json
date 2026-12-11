@@ -36,15 +36,15 @@
             "description": "",
             "tags": [],
             "required": false,
-            "type": "\"md\" | \"sm\" | \"none\" | undefined",
+            "type": "\"md\" | \"none\" | \"sm\" | undefined",
             "schema": {
               "kind": "enum",
-              "type": "\"md\" | \"sm\" | \"none\" | undefined",
+              "type": "\"md\" | \"none\" | \"sm\" | undefined",
               "schema": [
                 "undefined",
                 "\"md\"",
-                "\"sm\"",
-                "\"none\""
+                "\"none\"",
+                "\"sm\""
               ]
             },
             "declarations": []
@@ -358,14 +358,14 @@
             "name": "enum",
             "value": [
               "md",
-              "sm",
-              "none"
+              "none",
+              "sm"
             ],
             "required": false
           },
           "table": {
             "type": {
-              "summary": "\"md\" | \"sm\" | \"none\""
+              "summary": "\"md\" | \"none\" | \"sm\""
             },
             "defaultValue": {
               "summary": "\"md\""
@@ -416,7 +416,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type MmCardProps = {\n  /** @default \"default\" */\n  variant?: \"default\" | \"outlined\";\n  /** @default \"md\" */\n  padding?: \"md\" | \"sm\" | \"none\";\n}\n```\n\n## Slots\n\nEach slot is typed with the props it passes to its content.\n\n```\nexport type MmCardSlots = {\n  header: {};\n  default: {};\n  footer: {};\n}\n```",
+      "apiDescription": "## Props\n\n```\nexport type MmCardProps = {\n  /** @default \"default\" */\n  variant?: \"default\" | \"outlined\";\n  /** @default \"md\" */\n  padding?: \"md\" | \"none\" | \"sm\";\n}\n```\n\n## Slots\n\nEach slot is typed with the props it passes to its content.\n\n```\nexport type MmCardSlots = {\n  header: {};\n  default: {};\n  footer: {};\n}\n```",
       "renderer": "vue3"
     }
   }
