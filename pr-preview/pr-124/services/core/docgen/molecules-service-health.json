@@ -23,9 +23,9 @@
               "type": "HealthStatus | undefined",
               "schema": [
                 "undefined",
-                "\"not-checked\"",
                 "\"connected\"",
-                "\"failed\""
+                "\"failed\"",
+                "\"not-checked\""
               ]
             },
             "declarations": []
@@ -319,9 +319,9 @@
           "type": {
             "name": "enum",
             "value": [
-              "not-checked",
               "connected",
-              "failed"
+              "failed",
+              "not-checked"
             ],
             "required": false
           },
