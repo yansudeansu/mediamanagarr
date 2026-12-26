@@ -352,23 +352,11 @@
           "name": "pendingAction",
           "description": "",
           "type": {
-            "name": "union",
+            "name": "enum",
             "value": [
-              {
-                "name": "other",
-                "value": "null",
-                "required": false
-              },
-              {
-                "name": "other",
-                "value": "\"primary\"",
-                "required": false
-              },
-              {
-                "name": "other",
-                "value": "\"remove\"",
-                "required": false
-              }
+              "primary",
+              "remove",
+              null
             ],
             "required": false
           },
