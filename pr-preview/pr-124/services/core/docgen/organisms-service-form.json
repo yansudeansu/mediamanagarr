@@ -175,15 +175,15 @@
             "description": "",
             "tags": [],
             "required": false,
-            "type": "\"connected\" | \"failed\" | \"not-checked\" | undefined",
+            "type": "\"not-checked\" | \"connected\" | \"failed\" | undefined",
             "schema": {
               "kind": "enum",
-              "type": "\"connected\" | \"failed\" | \"not-checked\" | undefined",
+              "type": "\"not-checked\" | \"connected\" | \"failed\" | undefined",
               "schema": [
                 "undefined",
+                "\"not-checked\"",
                 "\"connected\"",
-                "\"failed\"",
-                "\"not-checked\""
+                "\"failed\""
               ]
             },
             "declarations": []
@@ -866,15 +866,15 @@
           "type": {
             "name": "enum",
             "value": [
+              "not-checked",
               "connected",
-              "failed",
-              "not-checked"
+              "failed"
             ],
             "required": false
           },
           "table": {
             "type": {
-              "summary": "\"connected\" | \"failed\" | \"not-checked\""
+              "summary": "\"not-checked\" | \"connected\" | \"failed\""
             },
             "defaultValue": {
               "summary": "\"not-checked\""
@@ -1173,7 +1173,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type MmServiceFormProps = {\n  name: string;\n  /** @default \"\" */\n  description?: string;\n  /** @default \"\" */\n  url?: string;\n  /** @default false */\n  configured?: boolean;\n  /** @default false */\n  loading?: boolean;\n  /** @default false */\n  testing?: boolean;\n  /** @default false */\n  removing?: boolean;\n  /** @default \"\" */\n  error?: string;\n  /** @default \"\" */\n  success?: string;\n  /** @default \"not-checked\" */\n  healthStatus?: \"connected\" | \"failed\" | \"not-checked\";\n  /** @default \"\" */\n  healthLastCheckedLabel?: string;\n  /** @default \"\" */\n  healthError?: string;\n  /** @default false */\n  canReuseSavedKey?: boolean;\n  /** @default \"\" */\n  userSelectionLabel?: string;\n  /** @default \"\" */\n  userSelectionHint?: string;\n  /** @default [] */\n  userOptions?: UserOption[];\n  /** @default \"\" */\n  selectedUserId?: string;\n  /** @default false */\n  usersLoading?: boolean;\n  /** @default false */\n  userSaving?: boolean;\n  /** @default \"\" */\n  usersError?: string;\n  /** @default \"\" */\n  userSuccess?: string;\n  /** @default \"\" */\n  removalNote?: string;\n}\n```\n\n## Events\n\n```\nexport type MmServiceFormEvents = {\n  remove: [];\n  connect: [payload: { url: string; apiKey: string; }];\n  testConnection: [];\n  selectUser: [userId: string];\n  edit: [];\n}\n```",
+      "apiDescription": "## Props\n\n```\nexport type MmServiceFormProps = {\n  name: string;\n  /** @default \"\" */\n  description?: string;\n  /** @default \"\" */\n  url?: string;\n  /** @default false */\n  configured?: boolean;\n  /** @default false */\n  loading?: boolean;\n  /** @default false */\n  testing?: boolean;\n  /** @default false */\n  removing?: boolean;\n  /** @default \"\" */\n  error?: string;\n  /** @default \"\" */\n  success?: string;\n  /** @default \"not-checked\" */\n  healthStatus?: \"not-checked\" | \"connected\" | \"failed\";\n  /** @default \"\" */\n  healthLastCheckedLabel?: string;\n  /** @default \"\" */\n  healthError?: string;\n  /** @default false */\n  canReuseSavedKey?: boolean;\n  /** @default \"\" */\n  userSelectionLabel?: string;\n  /** @default \"\" */\n  userSelectionHint?: string;\n  /** @default [] */\n  userOptions?: UserOption[];\n  /** @default \"\" */\n  selectedUserId?: string;\n  /** @default false */\n  usersLoading?: boolean;\n  /** @default false */\n  userSaving?: boolean;\n  /** @default \"\" */\n  usersError?: string;\n  /** @default \"\" */\n  userSuccess?: string;\n  /** @default \"\" */\n  removalNote?: string;\n}\n```\n\n## Events\n\n```\nexport type MmServiceFormEvents = {\n  remove: [];\n  connect: [payload: { url: string; apiKey: string; }];\n  testConnection: [];\n  selectUser: [userId: string];\n  edit: [];\n}\n```",
       "renderer": "vue3"
     }
   }
